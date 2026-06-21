@@ -13,6 +13,9 @@
 <meta property="og:url" content="https://claudiaconen.com/">
 <meta property="og:locale" content="de_DE">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://claudiaconen.com/assets/og-claudia.jpg">
+<meta name="twitter:image" content="https://claudiaconen.com/assets/og-claudia.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Person","@id":"https://claudiaconen.com/#claudia","name":"Claudia Conen","jobTitle":"Keynote-Speakerin, KI-Managerin, Voice-to-Brain-Expertin","description":"Claudia Conen macht Menschen und Unternehmen im KI-Zeitalter unverwechselbar — durch hörbare Persönlichkeit, die Vertrauen schafft. Sie hilft bei Unsicherheit beim Sprechen, Redeangst, Lampenfieber und Stimmwirkung.","url":"https://claudiaconen.com/","knowsAbout":["Unsicherheit beim Sprechen","Redeangst","Lampenfieber","Stimmwirkung","Rhetorik","Keynote Speaking","Storytelling","Künstliche Intelligenz","Kommunikation","Personal Branding"],"address":{"@type":"PostalAddress","addressLocality":"Köln","addressCountry":"DE"}},
@@ -315,6 +318,32 @@ footer{background:var(--navy);color:rgba(255,255,255,.7);padding:50px 0 36px;fon
 footer .brand{color:#fff}footer .brand b{color:var(--gold-b)}
 footer .sig{font-family:var(--serif);font-style:italic;color:var(--gold-b)}
 footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{color:var(--gold-b)}footer .foot-legal a:hover{text-decoration:underline}
+
+/* Angebote/Preise */
+.price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;max-width:1100px;margin:0 auto}
+.price-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 22px;display:flex;flex-direction:column;box-shadow:0 14px 38px rgba(22,34,59,.07);transition:transform .25s,box-shadow .25s}
+.price-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(22,34,59,.13)}
+.price-card.featured{background:linear-gradient(170deg,#fff,var(--champ));border-color:var(--gold)}
+.pc-tag{font-family:var(--mont);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.price-card h3{font-family:var(--serif);font-size:1.3rem;color:var(--navy-2);margin:8px 0 6px}
+.pc-price{font-family:var(--serif);font-size:1.7rem;color:var(--navy-2);font-weight:700;margin-bottom:14px}
+.pc-price small{display:block;font-family:var(--sans);font-size:.7rem;font-weight:400;color:var(--muted);letter-spacing:0}
+.price-card ul{list-style:none;margin:0 0 18px;padding:0;flex:1}
+.price-card li{position:relative;padding:5px 0 5px 20px;font-size:.92rem;color:var(--ink);line-height:1.4}
+.price-card li::before{content:'✓';position:absolute;left:0;color:var(--gold-d);font-weight:700}
+.price-card .btn{width:100%;justify-content:center;font-size:.8rem;padding:12px}
+.price-note{text-align:center;color:var(--muted);font-size:.9rem;margin-top:24px;max-width:680px;margin-left:auto;margin-right:auto}
+@media(max-width:900px){.price-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.price-grid{grid-template-columns:1fr}}
+/* Lead-Magnet / Newsletter */
+.lead-band{background:linear-gradient(160deg,var(--navy),var(--navy-2));padding:clamp(3rem,7vw,5rem) 0}
+.lead-in{max-width:680px;margin:0 auto;text-align:center}
+.lead-in h2{color:#fff;font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.4rem 0 .8rem}
+.lead-in p{color:rgba(255,255,255,.82);font-size:1.05rem;font-weight:300}
+.lead-form{display:flex;gap:10px;max-width:480px;margin:22px auto 10px;flex-wrap:wrap;justify-content:center}
+.lead-form input{flex:1;min-width:220px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);border-radius:999px;padding:14px 20px;font-family:var(--sans);font-size:1rem}
+.lead-form .btn{white-space:nowrap}
+.lead-mini{display:block;color:rgba(255,255,255,.55);font-size:.8rem;margin-top:4px}
 </style>
 </head>
 <body>
@@ -328,6 +357,8 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <a href="#methode">Methode</a>
     <a href="#ueber">Über mich</a>
     <a href="#ki">KI</a>
+    <a href="#angebote">Angebote</a>
+    <a href="wissen.html">Wissen</a>
     <a href="#kontakt" class="btn btn-gold" style="padding:11px 22px">Erstgespräch</a>
   </div>
 </div></nav>
@@ -624,6 +655,18 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 </section>
 
 <!-- COMMUNITY -->
+<section class="sec-pad" id="angebote">
+  <div class="wrap">
+    <div class="sh reveal"><span class="eyebrow">Dein Weg mit mir</span><h2>Vom ersten Funken bis zur großen Bühne</h2><p>Für jede Etappe der richtige Schritt — du entscheidest, wie weit du gehst.</p></div>
+    <div class="price-grid reveal">
+      <div class="price-card"><span class="pc-tag">Zum Kennenlernen</span><h3>Wirkungstyp-Test</h3><div class="pc-price">Gratis</div><ul><li>In 3 Minuten deinen Wirkungstyp erkennen</li><li>Sofort-Impuls für mehr Wirkung</li><li>Unverbindlich</li></ul><a href="#lead" class="btn btn-ghost">Test starten</a></div>
+      <div class="price-card"><span class="pc-tag">Training</span><h3>Masterclass &amp; Coaching</h3><div class="pc-price">ab 490 €<small>individuell</small></div><ul><li>1:1 oder Gruppe</li><li>Stimme · Rhetorik · Auftreten</li><li>Praxisnah &amp; persönlich</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Anfragen</a></div>
+      <div class="price-card featured"><span class="pc-tag">Beliebt</span><h3>Keynote</h3><div class="pc-price">ab 3.500 €<small>individuell</small></div><ul><li>Mensch &amp; KI · Wirkung · Persönlichkeit</li><li>Maßgeschneidert auf dein Event</li><li>Live oder hybrid</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-gold">Keynote anfragen</a></div>
+      <div class="price-card"><span class="pc-tag">Ausbildung</span><h3>Redner-Ausbildung</h3><div class="pc-price">ab 4.990 €<small>individuell</small></div><ul><li>Speaker- oder Freie-Redner-Weg</li><li>Eigenes Zertifikat</li><li>Von der Idee bis zur Bühne</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Mehr erfahren</a></div>
+    </div>
+    <p class="price-note">Alle Preise netto &amp; individuell auf dein Ziel zugeschnitten. <b>VIP-Begleitung &amp; Inhouse-Programme auf Anfrage.</b></p>
+  </div>
+</section>
 <section class="comm sec-pad">
   <div class="wrap comm-in reveal">
     <span class="eyebrow">Die Community</span>
@@ -652,15 +695,27 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <span class="eyebrow">Dein nächster Schritt</span>
     <h2>Starke Kommunikation beginnt jetzt.</h2>
     <p>Das Erstgespräch: 30 Minuten. Kostenlos. Unverbindlich. Direkt.</p>
-    <a href="#" onclick="openCM();return false;" class="btn btn-gold">Erstgespräch sichern</a>
+    <a href="#" onclick="openCM();return false;" class="btn btn-gold">Erstgespräch sichern</a> <a href="https://calendly.com/DEIN-CALENDLY-LINK" class="btn btn-ghost" rel="nofollow" target="_blank">📅 Termin direkt buchen</a>
   </div>
 </section>
 
 <div class="tickerbar bottom slogan"><div class="track"><span>Wo auch immer du wirken willst — werde <span class="hl">unverwechselbar</span>.</span><span class="dot">✦</span><span>Empathie schlägt Algorithmus.</span><span class="dot">✦</span><span>Wissen ist kopierbar. <span class="hl">Du bist es nicht.</span></span><span class="dot">✦</span><span>KI macht alle perfekt — du machst den Unterschied.</span><span class="dot">✦</span><span>Wo auch immer du wirken willst — werde <span class="hl">unverwechselbar</span>.</span><span class="dot">✦</span><span>Empathie schlägt Algorithmus.</span><span class="dot">✦</span><span>Wissen ist kopierbar. <span class="hl">Du bist es nicht.</span></span><span class="dot">✦</span><span>KI macht alle perfekt — du machst den Unterschied.</span><span class="dot">✦</span></div></div>
+<section class="lead-band" id="lead">
+  <div class="wrap lead-in reveal">
+    <span class="eyebrow" style="color:var(--gold-b)">Gratis für dich</span>
+    <h2>Welcher Wirkungstyp bist du?</h2>
+    <p>Erkenne in wenigen Minuten, wie du wirkst — und wie du sofort unverwechselbarer wirst. Plus: Impulse für hörbare Persönlichkeit direkt in dein Postfach.</p>
+    <form class="lead-form" action="https://formspree.io/f/DEIN-FORMSPREE-ID" method="POST">
+      <input type="email" name="email" placeholder="Deine E-Mail" required>
+      <button type="submit" class="btn btn-gold">Gratis sichern →</button>
+    </form>
+    <span class="lead-mini">Kein Spam. Abmeldung jederzeit. Deine Daten sind sicher.</span>
+  </div>
+</section>
 <footer>
   <div class="wrap foot-in">
     <div><a href="#" class="brand">Claudia <b>Conen</b></a><div class="sig">Hörbare Persönlichkeit · Wirkungskraft Mensch im KI-Zeitalter</div></div>
-    <div class="foot-legal">© 2026 Claudia Conen · Köln<br><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
+    <div class="foot-legal">© 2026 Claudia Conen · Köln<br><a href="wissen.html">Wissensbibliothek</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
   </div>
 </footer>
 
@@ -690,9 +745,9 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <h3>Von Mensch zu Mensch.</h3>
     <p>Erzähl mir kurz, worum es geht — ich melde mich persönlich bei dir.</p>
     <form class="cform" onsubmit="return cmSend(event)">
-      <input type="text" placeholder="Dein Name" required>
-      <input type="email" placeholder="Deine E-Mail" required>
-      <textarea placeholder="Worum geht's?" rows="3"></textarea>
+      <input type="text" name="name" placeholder="Dein Name" required>
+      <input type="email" name="email" placeholder="Deine E-Mail" required>
+      <textarea name="message" placeholder="Worum geht's?" rows="3"></textarea>
       <button type="submit" class="btn btn-gold">Anfrage senden</button>
     </form>
     <div class="cmok" hidden>Danke! Ich melde mich persönlich bei dir. 🙏</div>
@@ -707,7 +762,8 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 <script>
 function openCM(){var m=document.getElementById('cmodal');m.classList.add('on');m.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
 function closeCM(){var m=document.getElementById('cmodal');m.classList.remove('on');m.setAttribute('aria-hidden','true');document.body.style.overflow='';}
-function cmSend(e){e.preventDefault();e.target.style.display='none';document.querySelector('.cmok').hidden=false;return false;}
+var CONTACT_ENDPOINT='https://formspree.io/f/DEIN-FORMSPREE-ID';
+function cmSend(e){e.preventDefault();var f=e.target;if(CONTACT_ENDPOINT.indexOf('DEIN-')===-1){fetch(CONTACT_ENDPOINT,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});}f.style.display='none';document.querySelector('.cmok').hidden=false;return false;}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeCM();});
 </script>
 <script>
