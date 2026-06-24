@@ -346,9 +346,12 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 .lead-mini{display:block;color:rgba(255,255,255,.55);font-size:.8rem;margin-top:4px}
 .bekannt{background:linear-gradient(160deg,var(--navy),var(--navy-2));padding:32px 0 30px}
 .bekannt-ey{display:block;text-align:center;font-family:var(--mont);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-b);font-weight:700;margin-bottom:18px}
-.bekannt-strips{display:flex;flex-direction:column;gap:8px;max-width:1000px;margin:0 auto;padding:0 24px}
-.bekannt-strips img{width:100%;height:auto;display:block;mix-blend-mode:screen}
-@media(max-width:680px){.bekannt-strips{gap:6px}}
+.logo-ticker{overflow:hidden;width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.logo-track{display:flex;align-items:center;gap:56px;width:max-content;animation:logomarq 38s linear infinite}
+.logo-track img{height:52px;width:auto;display:block;mix-blend-mode:screen;opacity:.92}
+.logo-ticker:hover .logo-track{animation-play-state:paused}
+@keyframes logomarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(max-width:680px){.logo-track img{height:40px}.logo-track{gap:36px}}
 </style>
 </head>
 <body>
@@ -392,10 +395,12 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 </header>
 <section class="bekannt">
   <span class="bekannt-ey">Bekannt aus · Medien &amp; Partner</span>
-  <div class="bekannt-strips">
-    <img src="assets/bekannt-aus-1.jpg" alt="Bekannt aus: RTL, GSA, Karrierebibel, ERFOLG Magazin, Speak Club, Smarter Schreiben">
-    <img src="assets/bekannt-aus-2.jpg" alt="Partner & Bühnen: Sat.1, Germany's next Speaker Star, Charisma Speaker, Fabian Mahnke, Kloster Kitchen">
-  </div>
+  <div class="logo-ticker"><div class="logo-track">
+    <img src="assets/bekannt-aus-1.jpg" alt="Bekannt aus: RTL, GSA, Karrierebibel, ERFOLG Magazin, Speak Club">
+    <img src="assets/bekannt-aus-2.jpg" alt="Partner: Sat.1, Germany's next Speaker Star, Charisma Speaker, Kloster Kitchen">
+    <img src="assets/bekannt-aus-1.jpg" alt="" aria-hidden="true">
+    <img src="assets/bekannt-aus-2.jpg" alt="" aria-hidden="true">
+  </div></div>
 </section>
 
 <!-- FÜR WEN -->
