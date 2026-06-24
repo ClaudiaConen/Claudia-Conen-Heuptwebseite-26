@@ -344,14 +344,15 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 .lead-form input{flex:1;min-width:220px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);border-radius:999px;padding:14px 20px;font-family:var(--sans);font-size:1rem}
 .lead-form .btn{white-space:nowrap}
 .lead-mini{display:block;color:rgba(255,255,255,.55);font-size:.8rem;margin-top:4px}
-.bekannt{background:linear-gradient(160deg,var(--navy),var(--navy-2));padding:32px 0 30px}
-.bekannt-ey{display:block;text-align:center;font-family:var(--mont);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-b);font-weight:700;margin-bottom:18px}
+.bekannt{background:linear-gradient(180deg,#fff,var(--bone));border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0 28px}
+.bekannt-ey{display:block;text-align:center;font-family:var(--mont);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d);font-weight:700;margin-bottom:20px}
 .logo-ticker{overflow:hidden;width:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
-.logo-track{display:flex;align-items:center;gap:56px;width:max-content;animation:logomarq 38s linear infinite}
-.logo-track img{height:52px;width:auto;display:block;mix-blend-mode:screen;opacity:.92}
+.logo-track{display:flex;align-items:center;gap:64px;width:max-content;animation:logomarq 34s linear infinite}
+.logo-track img{height:42px;width:auto;display:block;opacity:.78;transition:opacity .25s;filter:saturate(.9)}
+.logo-track img:hover{opacity:1;filter:none}
 .logo-ticker:hover .logo-track{animation-play-state:paused}
 @keyframes logomarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@media(max-width:680px){.logo-track img{height:40px}.logo-track{gap:36px}}
+@media(max-width:680px){.logo-track img{height:34px}.logo-track{gap:40px}}
 </style>
 </head>
 <body>
@@ -396,10 +397,16 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 <section class="bekannt">
   <span class="bekannt-ey">Bekannt aus · Medien &amp; Partner</span>
   <div class="logo-ticker"><div class="logo-track">
-    <img src="assets/bekannt-aus-1.jpg" alt="Bekannt aus: RTL, GSA, Karrierebibel, ERFOLG Magazin, Speak Club">
-    <img src="assets/bekannt-aus-2.jpg" alt="Partner: Sat.1, Germany's next Speaker Star, Charisma Speaker, Kloster Kitchen">
-    <img src="assets/bekannt-aus-1.jpg" alt="" aria-hidden="true">
-    <img src="assets/bekannt-aus-2.jpg" alt="" aria-hidden="true">
+    <img src="assets/logos/sat1.png" alt="Sat.1">
+    <img src="assets/logos/rtl.svg" alt="RTL">
+    <img src="assets/logos/gsa.png" alt="GSA — German Speakers Association">
+    <img src="assets/logos/karrierebibel.svg" alt="Karrierebibel">
+    <img src="assets/logos/erfolg.png" alt="ERFOLG Magazin">
+    <img src="assets/logos/sat1.png" aria-hidden="true" alt="Sat.1">
+    <img src="assets/logos/rtl.svg" aria-hidden="true" alt="RTL">
+    <img src="assets/logos/gsa.png" aria-hidden="true" alt="GSA — German Speakers Association">
+    <img src="assets/logos/karrierebibel.svg" aria-hidden="true" alt="Karrierebibel">
+    <img src="assets/logos/erfolg.png" aria-hidden="true" alt="ERFOLG Magazin">
   </div></div>
 </section>
 
