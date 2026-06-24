@@ -344,6 +344,11 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 .lead-form input{flex:1;min-width:220px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.95);border-radius:999px;padding:14px 20px;font-family:var(--sans);font-size:1rem}
 .lead-form .btn{white-space:nowrap}
 .lead-mini{display:block;color:rgba(255,255,255,.55);font-size:.8rem;margin-top:4px}
+.bekannt{background:linear-gradient(160deg,var(--navy),var(--navy-2));padding:32px 0 30px}
+.bekannt-ey{display:block;text-align:center;font-family:var(--mont);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-b);font-weight:700;margin-bottom:18px}
+.bekannt-strips{display:flex;flex-direction:column;gap:8px;max-width:1000px;margin:0 auto;padding:0 24px}
+.bekannt-strips img{width:100%;height:auto;display:block;mix-blend-mode:screen}
+@media(max-width:680px){.bekannt-strips{gap:6px}}
 </style>
 </head>
 <body>
@@ -385,6 +390,13 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     </div>
   </div>
 </header>
+<section class="bekannt">
+  <span class="bekannt-ey">Bekannt aus · Medien &amp; Partner</span>
+  <div class="bekannt-strips">
+    <img src="assets/bekannt-aus-1.jpg" alt="Bekannt aus: RTL, GSA, Karrierebibel, ERFOLG Magazin, Speak Club, Smarter Schreiben">
+    <img src="assets/bekannt-aus-2.jpg" alt="Partner & Bühnen: Sat.1, Germany's next Speaker Star, Charisma Speaker, Fabian Mahnke, Kloster Kitchen">
+  </div>
+</section>
 
 <!-- FÜR WEN -->
 <section class="sec-pad" id="themen">
