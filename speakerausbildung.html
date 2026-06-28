@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speaker Academy — Werde die Stimme, an die man sich erinnert | Claudia Conen</title>
+<meta name="description" content="Die Speaker Academy von Claudia Conen: In 5 Modulen von der Selbsterkenntnis auf die Bühne. Foundation & Mastery, zertifiziert. Voice-to-Brain®.">
+<meta name="keywords" content="Speaker Academy, Speaker Ausbildung, Redner werden, Keynote lernen, Storytelling, Bühnenpräsenz, Redeangst, Voice-to-Brain, Claudia Conen">
+<link rel="canonical" href="https://claudiaconen.com/speakerausbildung.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="thema.css">
+<style>
+/* Page-specific: Transformationsweg-Balken (wie produkte.html .weg) */
+.weg{background:linear-gradient(180deg,var(--pure),var(--bone));border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:40px 0;margin:30px 0 0}
+.weg-h{text-align:center;font-family:var(--mont);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-d);font-weight:700;margin-bottom:22px}
+.weg-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;max-width:960px;margin:0 auto;padding:0 16px}
+.weg-step{font-family:var(--serif);color:var(--navy-2);font-size:clamp(.95rem,1.6vw,1.15rem);font-weight:600}
+.weg-arrow{color:var(--gold);font-size:1.1rem}
+/* Modul-Karten */
+.module-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.module{background:var(--pure);border:1px solid var(--line);border-radius:20px;padding:clamp(1.6rem,2.4vw,2rem);box-shadow:0 16px 40px rgba(22,34,59,.06);transition:transform .4s ease,box-shadow .4s ease}
+.module:hover{transform:translateY(-6px);box-shadow:0 28px 64px rgba(22,34,59,.13)}
+.module-num{font-family:var(--serif);font-size:2.2rem;font-weight:800;color:var(--gold-d);line-height:1;margin-bottom:.5rem}
+.module h3{font-family:var(--serif);font-size:1.32rem;color:var(--navy-2);font-weight:700;line-height:1.2;margin:0 0 .6rem}
+.module p{font-size:1rem;line-height:1.6;color:var(--ink)}
+/* Preis-Karten (Stil wie produkte.html .stufe) */
+.preise{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:900px;margin:0 auto}
+.preis-card{background:var(--pure);border:1px solid var(--line);border-radius:22px;padding:clamp(1.8rem,3vw,2.6rem);box-shadow:0 16px 40px rgba(22,34,59,.06);transition:transform .4s ease,box-shadow .4s ease}
+.preis-card:hover{transform:translateY(-6px);box-shadow:0 28px 64px rgba(22,34,59,.13)}
+.preis-card.feature{background:linear-gradient(160deg,var(--pure),var(--champ));border-color:rgba(218,165,32,.4)}
+.preis-card .stufe-tag{font-family:var(--mont);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.preis-card h3{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,1.9rem);color:var(--navy-2);font-weight:700;margin:4px 0 6px;line-height:1.12}
+.preis-card .preis{font-family:var(--serif);color:var(--gold-d);font-size:1.6rem;font-weight:700;margin-bottom:12px}
+.preis-card p{font-size:1.02rem;margin:0}
+.preis-hinweis{text-align:center;font-family:var(--mont);font-size:.82rem;letter-spacing:.04em;color:var(--muted);font-weight:600;margin-top:22px}
+/* Testimonial Video-Platzhalter */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:1000px;margin:0 auto}
+.video-platzhalter{background:linear-gradient(150deg,var(--navy),var(--navy-2));border-radius:18px;aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:1.4rem;text-align:center;color:rgba(255,255,255,.78);font-style:italic;font-size:.86rem;box-shadow:0 16px 40px rgba(22,34,59,.12)}
+.video-platzhalter .play{width:54px;height:54px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-b));display:flex;align-items:center;justify-content:center;box-shadow:0 8px 22px rgba(218,165,32,.4)}
+.video-platzhalter .play::before{content:'';display:block;width:0;height:0;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent var(--navy-2);margin-left:3px}
+@media(max-width:820px){.module-grid{grid-template-columns:1fr 1fr}.testi-grid{grid-template-columns:1fr}.preise{grid-template-columns:1fr}}
+@media(max-width:560px){.module-grid{grid-template-columns:1fr}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Für wen ist die Academy?","acceptedAnswer":{"@type":"Answer","text":"Für angehende und erfahrene Speaker, Coaches, Unternehmer — alle, die mit Wirkung sprechen wollen."}},
+{"@type":"Question","name":"Brauche ich Vorerfahrung?","acceptedAnswer":{"@type":"Answer","text":"Nein. Wir starten bei dir, nicht bei Technik. Foundation ist für den Einstieg gemacht."}},
+{"@type":"Question","name":"Unterschied Foundation/Mastery?","acceptedAnswer":{"@type":"Answer","text":"Foundation legt das Fundament. Mastery geht in die volle Tiefe — bis zur bühnenreifen Keynote."}},
+{"@type":"Question","name":"Bekomme ich ein Zertifikat?","acceptedAnswer":{"@type":"Answer","text":"Ja. Eine zertifizierte Ausbildung, die deinen Wert sichtbar macht."}},
+{"@type":"Question","name":"Einzeln oder in der Gruppe?","acceptedAnswer":{"@type":"Answer","text":"Kleine Gruppe für Community plus 1:1-Anteile für deinen persönlichen Durchbruch."}},
+{"@type":"Question","name":"Wie lange dauert sie?","acceptedAnswer":{"@type":"Answer","text":"In Modulen aufgebaut, in deinem Tempo. Details klären wir im Erstgespräch."}},
+{"@type":"Question","name":"Online oder vor Ort?","acceptedAnswer":{"@type":"Answer","text":"Beides möglich — je nach Modul und Gruppe."}},
+{"@type":"Question","name":"Hilft das gegen Redeangst?","acceptedAnswer":{"@type":"Answer","text":"Ja, von Grund auf. Wir verwandeln Angst in Energie, statt sie zu bekämpfen."}},
+{"@type":"Question","name":"Was ist Voice-to-Brain®?","acceptedAnswer":{"@type":"Answer","text":"Meine Methode: deine Persönlichkeit hörbar machen — vom Ohr ins Herz, in Sekunden Vertrauen."}},
+{"@type":"Question","name":"Wie melde ich mich an?","acceptedAnswer":{"@type":"Answer","text":"Über eine kurze Anfrage. Im Gespräch klären wir, ob Foundation oder Mastery zu dir passt."}}
+]}
+</script>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a href="index.html" class="brand">Claudia <b>Conen</b></a>
+  <a href="produkte.html" class="back">← Alle Angebote</a>
+</div></div>
+
+<div class="hero">
+  <div class="ey">Ausbildung · Speaker Academy</div>
+  <h1>Werde die Stimme, an die man sich erinnert.</h1>
+  <p class="lead">Nicht lauter. Nicht perfekter. Sondern unverwechselbar. In der Speaker Academy gehen wir den ganzen Weg — von dem, was dich ausmacht, bis auf die Bühne, die dir gehört.</p>
+</div>
+
+<div class="wrap" style="margin-top:14px">
+  <div class="foto-platzhalter"><span>📸</span><span>[FOTO: Claudia coacht angehende Speaker / kraftvoller Bühnen-Moment]</span></div>
+</div>
+
+<section class="weg">
+  <div class="weg-h">Der Weg, den wir gemeinsam gehen</div>
+  <div class="weg-row">
+    <span class="weg-step">Selbsterkenntnis</span><span class="weg-arrow">→</span>
+    <span class="weg-step">Selbstannahme</span><span class="weg-arrow">→</span>
+    <span class="weg-step">Selbstwirksamkeit</span><span class="weg-arrow">→</span>
+    <span class="weg-step">Selbstvertrauen</span><span class="weg-arrow">→</span>
+    <span class="weg-step">Selbstbewusstsein</span><span class="weg-arrow">→</span>
+    <span class="weg-step" style="color:var(--gold-d)">Vertrauen</span>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="sh"><span class="ey">Die Ausbildung</span><h2>5 Module — vom Kern bis auf die Bühne</h2></div>
+  <div class="module-grid">
+    <div class="module">
+      <div class="module-num">1</div>
+      <h3>Selbsterkenntnis</h3>
+      <p>Wer bist du — und warum hört man dir zu? Wir finden deinen Kern, deine Geschichte, deinen Antrieb.</p>
+    </div>
+    <div class="module">
+      <div class="module-num">2</div>
+      <h3>Selbstwirksamkeit</h3>
+      <p>Von der Angst zur Energie. Du lernst, deine Wirkung bewusst zu steuern — mit Stimme, Blick und Haltung.</p>
+    </div>
+    <div class="module">
+      <div class="module-num">3</div>
+      <h3>Storytelling</h3>
+      <p>Deine Botschaft als Geschichte, die bleibt. Die Struktur, die seit Jahrtausenden überzeugt.</p>
+    </div>
+    <div class="module">
+      <div class="module-num">4</div>
+      <h3>Marke</h3>
+      <p>Dein Thema, deine Positionierung, dein Leuchtturm-Satz. Damit man dich bucht, nicht nur hört.</p>
+    </div>
+    <div class="module">
+      <div class="module-num">5</div>
+      <h3>Bühne</h3>
+      <p>Der Auftritt: Präsenz, Dramaturgie, Umgang mit Lampenfieber. Bis die Bühne dir gehört.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tint">
+  <div class="sh"><span class="ey">Deine Investition</span><h2>Zwei Wege — ein Ziel</h2></div>
+  <div class="preise">
+    <div class="preis-card">
+      <div class="stufe-tag">Einstieg & Fundament</div>
+      <h3>Foundation</h3>
+      <div class="preis">1.490 €</div>
+      <p>Dein Einstieg und dein Fundament. Du findest deinen Kern, deine Geschichte und deine Wirkung — und stehst sicher auf der Bühne.</p>
+    </div>
+    <div class="preis-card feature">
+      <div class="stufe-tag">Volle Tiefe</div>
+      <h3>Mastery</h3>
+      <div class="preis">2.990 €</div>
+      <p>Die volle Tiefe — bis zur bühnenreifen Keynote. Wir gehen den ganzen Weg, bis deine Botschaft sitzt und die Bühne dir gehört.</p>
+    </div>
+  </div>
+  <p class="preis-hinweis">Zertifizierte Ausbildung · kleine Gruppen · 1:1-Anteile.</p>
+</section>
+
+<section class="sec">
+  <div class="sh"><span class="ey">Häufige Fragen</span><h2>Tipp die Karte an — sie dreht sich</h2></div>
+  <div class="flip-grid">
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Für wen ist die Academy?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Für angehende und erfahrene Speaker, Coaches, Unternehmer — alle, die mit Wirkung sprechen wollen.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Brauche ich Vorerfahrung?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Nein. Wir starten bei dir, nicht bei Technik. Foundation ist für den Einstieg gemacht.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Unterschied Foundation/Mastery?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Foundation legt das Fundament. Mastery geht in die volle Tiefe — bis zur bühnenreifen Keynote.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Bekomme ich ein Zertifikat?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Ja. Eine zertifizierte Ausbildung, die deinen Wert sichtbar macht.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Einzeln oder in der Gruppe?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Kleine Gruppe für Community plus 1:1-Anteile für deinen persönlichen Durchbruch.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Wie lange dauert sie?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>In Modulen aufgebaut, in deinem Tempo. Details klären wir im Erstgespräch.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Online oder vor Ort?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Beides möglich — je nach Modul und Gruppe.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Hilft das gegen Redeangst?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Ja, von Grund auf. Wir verwandeln Angst in Energie, statt sie zu bekämpfen.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Was ist Voice-to-Brain®?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Meine Methode: deine Persönlichkeit hörbar machen — vom Ohr ins Herz, in Sekunden Vertrauen.</p></div>
+    </div></div>
+    <div class="flip" onclick="this.classList.toggle('open')"><div class="flip-in">
+      <div class="flip-front"><div class="q">Wie melde ich mich an?</div><span class="hint">Antwort ansehen →</span></div>
+      <div class="flip-back"><span class="a-label">Antwort</span><p>Über eine kurze Anfrage. Im Gespräch klären wir, ob Foundation oder Mastery zu dir passt.</p></div>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec tint">
+  <div class="sh"><span class="ey">Echte Ergebnisse</span><h2>Stimmen aus der Academy</h2></div>
+  <div class="testi-grid">
+    <div class="video-platzhalter"><span class="play"></span><span>[VIDEO: Testimonial Absolvent:in — Name + Ergebnis]</span></div>
+    <div class="video-platzhalter"><span class="play"></span><span>[VIDEO: Testimonial Absolvent:in — Name + Ergebnis]</span></div>
+    <div class="video-platzhalter"><span class="play"></span><span>[VIDEO: Testimonial Absolvent:in — Name + Ergebnis]</span></div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="ey" style="color:var(--gold-b)">Dein Weg auf die Bühne</div>
+  <h2>Werde unverwechselbar — auf jeder Bühne.</h2>
+  <p>Erzähl mir, wo du stehst — wir finden heraus, ob Foundation oder Mastery dein Start ist.</p>
+  <a href="index.html#kontakt" class="btn">Ausbildung anfragen</a>
+</div>
+
+<div class="sec" style="padding-top:0">
+  <div class="related">
+    <a href="thema-redner-ausbildung.html">Redner-Ausbildung</a>
+    <a href="thema-storytelling.html">Storytelling</a>
+    <a href="thema-stimmwirkung.html">Sprechwirkung</a>
+    <a href="produkte.html">Alle Angebote</a>
+    <a href="speaker.html">Keynote buchen</a>
+  </div>
+</div>
+
+<div class="seiten-zitat">
+  <blockquote>„Wer sich selbst kennt, braucht keine Bühne zu erobern. Er betritt sie einfach."</blockquote>
+  <cite>Claudia Conen</cite>
+</div>
+
+<footer>
+  <div>
+    <a href="index.html">Startseite</a> ·
+    <a href="produkte.html">Angebote</a> ·
+    <a href="speaker.html">Speaker</a> ·
+    <a href="ueber-mich.html">Über mich</a> ·
+    <a href="wissen.html">Wissen</a> ·
+    <a href="impressum.html">Impressum</a>
+  </div>
+  <p style="margin-top:14px;opacity:.6">© Claudia Conen · „Die Umsatzstimme" · Voice-to-Brain®</p>
+</footer>
+</body>
+</html>

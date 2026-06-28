@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wissensbibliothek · Claudia Conen — Wirkung, Stimme, Rhetorik &amp; KI</title>
+<meta name="description" content="Die Wissensbibliothek von Claudia Conen: über 30 Beiträge zu Redeangst, Stimme &amp; Wirkung, Rhetorik, Storytelling, Positionierung, Mensch &amp; KI und Vertrauen. Verständlich, fundiert, sofort anwendbar.">
+<link rel="canonical" href="https://claudiaconen.com/wissen.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1628;--navy-2:#16223B;--ink:#3C4663;--muted:#8A93A6;--gold:#DAA520;--gold-b:#EAC76E;--gold-d:#A87C0A;--cream:#FDFBF7;--pure:#FFFEF9;--champ:#F7E7CE;--bone:#F5EFE6;--line:rgba(218,165,32,.22);--serif:'Playfair Display',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--mont:'Montserrat',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.7;font-weight:300}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.top{position:sticky;top:0;z-index:20;background:rgba(253,251,247,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top-in{max-width:1140px;margin:0 auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:var(--serif);font-size:1.25rem;color:var(--navy-2);text-decoration:none;font-weight:700}.brand b{color:var(--gold-d)}
+.back{font-family:var(--mont);font-weight:700;font-size:.82rem;color:var(--gold-d);text-decoration:none}
+.head{text-align:center;padding:64px 0 14px;max-width:780px;margin:0 auto}
+.head .ey{font-family:var(--mont);font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.head h1{font-family:var(--serif);font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--navy-2);font-weight:800;margin:.5rem 0;line-height:1.1}
+.head p{color:var(--ink);font-size:1.12rem;max-width:640px;margin:0 auto}
+.cats{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:22px 0 8px}
+.cats a{font-family:var(--mont);font-size:.74rem;font-weight:700;letter-spacing:.04em;color:var(--gold-d);background:rgba(218,165,32,.10);border:1px solid var(--line);border-radius:999px;padding:9px 16px;text-decoration:none;transition:.2s}
+.cats a:hover{background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2)}
+/* Featured */
+.featured{display:grid;grid-template-columns:1.05fr .95fr;gap:0;background:var(--pure);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(22,34,59,.1);margin:30px 0 10px;text-decoration:none}
+.featured .fimg{background-image:url('assets/fotos/buehne.jpg');background-size:cover;background-position:center;min-height:300px}
+.featured .fbody{padding:clamp(1.8rem,3vw,2.8rem);display:flex;flex-direction:column;justify-content:center}
+.featured .fpill{font-family:var(--mont);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.featured h2{font-family:var(--serif);font-size:clamp(1.6rem,2.8vw,2.2rem);color:var(--navy-2);font-weight:700;line-height:1.2;margin:8px 0 10px}
+.featured p{font-size:1.04rem;color:var(--ink);margin-bottom:14px}
+.featured .more{font-family:var(--mont);font-weight:700;font-size:.82rem;color:var(--gold-d)}
+.catsec{padding:42px 0 8px;scroll-margin-top:80px}
+.cat-h{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:26px}
+.cat-h h2{font-family:var(--serif);font-size:clamp(1.5rem,3vw,2rem);color:var(--navy-2);font-weight:700}
+.cat-h .cnt{font-family:var(--mont);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.art{display:flex;flex-direction:column;background:var(--pure);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 12px 32px rgba(22,34,59,.06);transition:transform .3s,box-shadow .3s;text-decoration:none}
+.art:hover{transform:translateY(-6px);box-shadow:0 26px 56px rgba(22,34,59,.14)}
+.art-img{height:172px;background-size:cover;background-position:center;position:relative}
+.art-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,22,40,.35))}
+.art-tag{position:absolute;bottom:11px;left:12px;z-index:2;font-family:var(--mont);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--navy-2);background:linear-gradient(135deg,var(--gold-b),var(--gold));border-radius:999px;padding:5px 11px}
+.art-body{padding:20px 20px 18px;display:flex;flex-direction:column;flex:1}
+.art h3{font-family:var(--serif);font-size:1.16rem;color:var(--navy-2);font-weight:700;line-height:1.28;margin:0 0 9px}
+.art p{font-size:.92rem;color:var(--ink);flex:1}
+.art-meta{display:flex;align-items:center;justify-content:space-between;margin-top:16px;border-top:1px solid var(--line);padding-top:12px}
+.art-author{display:flex;align-items:center;gap:8px;font-family:var(--mont);font-size:.72rem;font-weight:600;color:var(--ink)}
+.art-author img{width:26px;height:26px;border-radius:50%;object-fit:cover;object-position:center top}
+.rt{font-family:var(--mont);font-size:.7rem;color:var(--muted);font-weight:600}
+.rt::before{content:'⏱ ';opacity:.7}
+.cta{background:linear-gradient(160deg,var(--navy),var(--navy-2));border-radius:24px;padding:54px 28px;text-align:center;margin:64px 0 80px}
+.cta h2{font-family:var(--serif);color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:8px}
+.cta p{color:rgba(255,255,255,.82);margin-bottom:22px;font-size:1.05rem}
+.btn{font-family:var(--mont);font-weight:700;font-size:.88rem;text-decoration:none;border-radius:999px;padding:15px 32px;background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2);display:inline-block}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:880px){.grid{grid-template-columns:1fr 1fr}.featured{grid-template-columns:1fr}.featured .fimg{min-height:200px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><div class="top-in">
+  <a href="index.html" class="brand">Claudia <b>Conen</b></a>
+  <a href="index.html" class="back">← Zur Startseite</a>
+</div></div>
+
+<div class="wrap">
+  <div class="head">
+    <div class="ey">Wissensbibliothek</div>
+    <h1>Wissen, das wirkt.</h1>
+    <p>Antworten auf die Fragen, die dich wirklich weiterbringen — zu Wirkung, Stimme, Rhetorik, Positionierung und Mensch &amp; KI. Verständlich, fundiert, sofort anwendbar.</p>
+  </div>
+
+  <div class="cats">
+    <a href="#redeangst">Redeangst &amp; Auftreten</a>
+    <a href="#stimme">Stimme &amp; Wirkung</a>
+    <a href="#rhetorik">Rhetorik &amp; Storytelling</a>
+    <a href="#positionierung">Positionierung &amp; Marke</a>
+    <a href="#ki">Mensch &amp; KI</a>
+    <a href="#vertrauen">Vertrauen &amp; Kommunikation</a>
+    <a href="#buehne">Bühne &amp; Anlässe</a>
+  </div>
+
+  <a class="featured reveal" href="artikel/180-millisekunden-vertrauen.html">
+    <div class="fimg"></div>
+    <div class="fbody">
+      <span class="fpill">Featured · Neurowissenschaft</span>
+      <h2>Die ersten 180 Millisekunden: Warum Menschen dir (nicht) vertrauen</h2>
+      <p>So schnell entscheidet dein Gegenüber — emotional, bevor der Verstand mitredet. Was in diesem Augenblick in seinem Gehirn passiert, und wie du ihn für dich gewinnst.</p>
+      <span class="more">Jetzt lesen →</span>
+    </div>
+  </a>
+
+  <section class="catsec" id="redeangst">
+    <div class="cat-h"><h2>Redeangst &amp; sicheres Auftreten</h2><span class="cnt">5 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/redeangst-ueberwinden.html" data-cat="speaking.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/speaking.jpg')"><span class="art-tag">Auftreten</span></div>
+        <div class="art-body">
+          <h3>Redeangst überwinden: Die 7 wirksamsten Methoden</h3>
+          <p>75–90 % kennen Lampenfieber. Die Methoden, die Angst in Präsenz verwandeln — Schritt für Schritt, auch bei jahrelanger Sprechangst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/lampenfieber-vs-redeangst.html" data-cat="speaking.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/speaking.jpg')"><span class="art-tag">Auftreten</span></div>
+        <div class="art-body">
+          <h3>Lampenfieber oder Redeangst — was ist der Unterschied?</h3>
+          <p>Das eine macht dich wach, das andere blockiert dich. Wie du erkennst, was du hast — und was jeweils wirklich hilft.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/blackout-buehne.html" data-cat="speaking.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/speaking.jpg')"><span class="art-tag">Auftreten</span></div>
+        <div class="art-body">
+          <h3>Blackout auf der Bühne: Was tun, wenn der Kopf leer ist?</h3>
+          <p>Die Soforthilfe für den Ernstfall — und wie du Blackouts von vornherein verhinderst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/nervositaet-praesentation-soforttipps.html" data-cat="speaking.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/speaking.jpg')"><span class="art-tag">Auftreten</span></div>
+        <div class="art-body">
+          <h3>Nervosität vor der Präsentation: 10 Soforttipps</h3>
+          <p>Was du 60 Minuten, 5 Minuten und 10 Sekunden vor dem Auftritt tun kannst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">7 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/sicher-auftreten-introvertiert.html" data-cat="speaking.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/speaking.jpg')"><span class="art-tag">Auftreten</span></div>
+        <div class="art-body">
+          <h3>Sicher auftreten — auch als introvertierter Mensch</h3>
+          <p>Warum Wirkung nichts mit „laut“ zu tun hat — und wie Stille zur Stärke wird.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="stimme">
+    <div class="cat-h"><h2>Stimme &amp; Wirkung</h2><span class="cnt">4 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/stimme-verbessern.html" data-cat="buehne.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/buehne.jpg')"><span class="art-tag">Stimme</span></div>
+        <div class="art-body">
+          <h3>Wie wirkt meine Stimme — und wie verbessere ich sie?</h3>
+          <p>Tonlage, Tempo, Pausen: die Stellschrauben, mit denen du sofort souveräner klingst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/voice-to-brain.html" data-cat="buehne.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/buehne.jpg')"><span class="art-tag">Methode</span></div>
+        <div class="art-body">
+          <h3>Voice-to-Brain: Wie Worte direkt ins Herz gehen</h3>
+          <p>Warum Emotion vor Information entscheidet — und wie du den Weg vom Ohr ins Gehirn verkürzt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">8 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/charisma-lernen.html" data-cat="buehne.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/buehne.jpg')"><span class="art-tag">Wirkung</span></div>
+        <div class="art-body">
+          <h3>Charisma lernen — geht das wirklich?</h3>
+          <p>Ja. Charisma ist kein Talent, sondern eine Summe trainierbarer Signale. Welche das sind.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/koerpersprache-praesenz.html" data-cat="buehne.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/buehne.jpg')"><span class="art-tag">Präsenz</span></div>
+        <div class="art-body">
+          <h3>Körpersprache &amp; Präsenz: Was deine Haltung verrät</h3>
+          <p>Dein Körper spricht zuerst. Wie du Haltung, Blick und Gestik bewusst einsetzt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="rhetorik">
+    <div class="cat-h"><h2>Rhetorik &amp; Storytelling</h2><span class="cnt">6 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/storytelling-lernen.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Storytelling</span></div>
+        <div class="art-body">
+          <h3>Storytelling lernen: Die Formel für Geschichten, die bleiben</h3>
+          <p>Menschen vergessen Fakten, nie Gefühle. Der einfache Bauplan für Geschichten, die haften.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/perfekte-keynote.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Vortrag</span></div>
+        <div class="art-body">
+          <h3>Die perfekte Keynote: So baust du einen Vortrag, der haftet</h3>
+          <p>Vom roten Faden bis zum letzten Satz — die Struktur, an die man sich erinnert.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/ueberzeugend-praesentieren.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Rhetorik</span></div>
+        <div class="art-body">
+          <h3>Überzeugend präsentieren: Der Aufbau, der wirkt</h3>
+          <p>Warum die meisten Präsentationen langweilen — und wie du es besser machst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">7 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/frei-sprechen-ohne-notizen.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Rhetorik</span></div>
+        <div class="art-body">
+          <h3>Frei sprechen ohne Notizen — so geht's</h3>
+          <p>Die Methode, mit der du ohne Skript sicher und lebendig sprichst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/schlagfertigkeit-lernen.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Rhetorik</span></div>
+        <div class="art-body">
+          <h3>Schlagfertigkeit lernen: Souverän kontern</h3>
+          <p>Was du sagst, wenn dir die Worte fehlen — Techniken für den Moment.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/folien-die-nicht-langweilen.html" data-cat="event.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/event.jpg')"><span class="art-tag">Vortrag</span></div>
+        <div class="art-body">
+          <h3>Folien, die nicht langweilen: Präsentieren statt vorlesen</h3>
+          <p>Wie deine Slides unterstützen statt ablenken.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">8 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="positionierung">
+    <div class="cat-h"><h2>Positionierung &amp; Personal Brand</h2><span class="cnt">5 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/elevator-pitch.html" data-cat="portrait.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/portrait.jpg')"><span class="art-tag">Pitch</span></div>
+        <div class="art-body">
+          <h3>Der perfekte Elevator Pitch: In 30 Sekunden überzeugen</h3>
+          <p>Ein Satz, der hängen bleibt — die Formel für deine Kurzvorstellung.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/positionierung-finden.html" data-cat="portrait.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/portrait.jpg')"><span class="art-tag">Positionierung</span></div>
+        <div class="art-body">
+          <h3>Positionierung finden: Wie werde ich unverwechselbar?</h3>
+          <p>Der Weg von austauschbar zu unverwechselbar — klar, wofür du stehst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/personal-branding-selbststaendige.html" data-cat="portrait.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/portrait.jpg')"><span class="art-tag">Marke</span></div>
+        <div class="art-body">
+          <h3>Personal Branding für Selbständige — der Start</h3>
+          <p>Wie du als Person zur Marke wirst, ohne dich zu verbiegen.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/brand-voice.html" data-cat="portrait.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/portrait.jpg')"><span class="art-tag">Marke</span></div>
+        <div class="art-body">
+          <h3>Brand Voice: Wie klingt deine Marke?</h3>
+          <p>Deine Persönlichkeit ist dein stärkstes Marketinginstrument. So machst du sie hörbar.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/business-in-einem-satz.html" data-cat="portrait.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/portrait.jpg')"><span class="art-tag">Positionierung</span></div>
+        <div class="art-body">
+          <h3>Wie stelle ich mein Business in einem Satz vor?</h3>
+          <p>Klar, lebendig, merkfähig — Schluss mit „Ich mache irgendwas mit…“.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">7 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="ki">
+    <div class="cat-h"><h2>Mensch &amp; KI</h2><span class="cnt">5 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/angst-vor-ki.html" data-cat="connection.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/connection.jpg')"><span class="art-tag">Mensch &amp; KI</span></div>
+        <div class="art-body">
+          <h3>Angst vor KI? Was im Job wirklich bleibt</h3>
+          <p>KI ersetzt Aufgaben, nicht Menschlichkeit. Wo du unersetzlich bleibst — und wie du KI als Beschleuniger nutzt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/mensch-ki-was-nur-menschen-koennen.html" data-cat="connection.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/connection.jpg')"><span class="art-tag">Mensch &amp; KI</span></div>
+        <div class="art-body">
+          <h3>Mensch &amp; KI: Was nur Menschen können</h3>
+          <p>Vertrauen, Empathie, Haltung, Zwischentöne — die Fähigkeiten, die wertvoller werden.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/ki-im-unternehmen-einfuehren.html" data-cat="connection.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/connection.jpg')"><span class="art-tag">Business</span></div>
+        <div class="art-body">
+          <h3>KI im Unternehmen einführen — ohne die Mitarbeiter zu verlieren</h3>
+          <p>Warum Change an der Kommunikation scheitert — und wie du Vertrauen schaffst.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">8 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/chatgpt-fuer-einsteiger.html" data-cat="connection.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/connection.jpg')"><span class="art-tag">Einsteiger</span></div>
+        <div class="art-body">
+          <h3>ChatGPT &amp; Co. sinnvoll nutzen — für Einsteiger</h3>
+          <p>Der entspannte Einstieg in KI, verständlich und ohne Fachchinesisch.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/unverwechselbar-im-ki-zeitalter.html" data-cat="connection.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/connection.jpg')"><span class="art-tag">Mensch &amp; KI</span></div>
+        <div class="art-body">
+          <h3>Unverwechselbar im KI-Zeitalter bleiben</h3>
+          <p>Wenn alles kopierbar wird, entscheidet deine Persönlichkeit. So stärkst du sie.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="vertrauen">
+    <div class="cat-h"><h2>Vertrauen &amp; Kommunikation</h2><span class="cnt">4 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/vertrauen-aufbauen.html" data-cat="coaching.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/coaching.jpg')"><span class="art-tag">Psychologie</span></div>
+        <div class="art-body">
+          <h3>Vertrauen aufbauen: Die Psychologie dahinter</h3>
+          <p>Warum Menschen vertrauen, bevor sie verstehen — und wie du das nutzt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/reziprozitaet.html" data-cat="coaching.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/coaching.jpg')"><span class="art-tag">Psychologie</span></div>
+        <div class="art-body">
+          <h3>Reziprozität: Warum Geben gewinnt</h3>
+          <p>Das stärkste Prinzip der Überzeugung — ehrlich eingesetzt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/kundengespraeche-vertrauen.html" data-cat="coaching.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/coaching.jpg')"><span class="art-tag">Kommunikation</span></div>
+        <div class="art-body">
+          <h3>Kundengespräche, die Vertrauen schaffen</h3>
+          <p>Wie du im Gespräch überzeugst, ohne zu verkaufen.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">7 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/online-ueberzeugen.html" data-cat="coaching.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/coaching.jpg')"><span class="art-tag">Online</span></div>
+        <div class="art-body">
+          <h3>Online überzeugen: Wirkung in Videocalls &amp; Webinaren</h3>
+          <p>Stimme, Blick, Energie durch die Kamera — so erreichst du Menschen auch digital.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="catsec" id="buehne">
+    <div class="cat-h"><h2>Bühne, Moderation &amp; besondere Momente</h2><span class="cnt">5 Beiträge</span></div>
+    <div class="grid">
+      <a class="art reveal" href="artikel/keynote-speaker-finden.html" data-cat="gruppe.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/gruppe.jpg')"><span class="art-tag">Event</span></div>
+        <div class="art-body">
+          <h3>Wie finde ich den richtigen Keynote-Speaker?</h3>
+          <p>Die Kriterien, die über den Erfolg deines Events entscheiden.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/was-kostet-keynote-speaker.html" data-cat="gruppe.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/gruppe.jpg')"><span class="art-tag">Event</span></div>
+        <div class="art-body">
+          <h3>Was kostet ein Keynote-Speaker?</h3>
+          <p>Honorar-Spannen in Deutschland — und was den Preis wirklich bestimmt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">8 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/moderation-event.html" data-cat="gruppe.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/gruppe.jpg')"><span class="art-tag">Moderation</span></div>
+        <div class="art-body">
+          <h3>Moderation: Wie führe ich souverän durch ein Event?</h3>
+          <p>Der rote Faden, der einen Abend trägt — ohne dass es nach Arbeit aussieht.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">4 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/hochzeitsrede-trauerrede.html" data-cat="gruppe.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/gruppe.jpg')"><span class="art-tag">Anlässe</span></div>
+        <div class="art-body">
+          <h3>Hochzeitsrede &amp; Trauerrede: Worte für die großen Momente</h3>
+          <p>Wie du Worte findest, die berühren — wenn es am meisten zählt.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">5 Min</span></div>
+        </div>
+      </a>
+      <a class="art reveal" href="artikel/redner-werden.html" data-cat="gruppe.jpg">
+        <div class="art-img" style="background-image:url('assets/fotos/gruppe.jpg')"><span class="art-tag">Ausbildung</span></div>
+        <div class="art-body">
+          <h3>Redner werden: Wie werde ich Speaker?</h3>
+          <p>Der Weg von der ersten Idee bis auf die Bühne — als Beruf oder Business-Skill.</p>
+          <div class="art-meta"><span class="art-author"><img src="assets/fotos/portrait.jpg" alt="Claudia Conen">Claudia Conen</span><span class="rt">6 Min</span></div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Aus Wissen wird Wirkung.</h2>
+    <p>Du willst das nicht nur lesen, sondern können? Lass uns sprechen.</p>
+    <a href="index.html#kontakt" class="btn">Kostenloses Erstgespräch →</a>
+  </div>
+</div>
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*0.06)+'s';io.observe(el)});
+</script>
+</body>
+</html>
