@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Claudia Conen — Wirkungskraft Mensch im KI-Zeitalter</title>
 <meta name="description" content="Claudia Conen — Keynote-Speakerin & KI-Managerin für Kommunikation. Hilft bei Unsicherheit beim Sprechen, Redeangst, Lampenfieber & Stimmwirkung. Macht Menschen & Unternehmen im KI-Zeitalter unverwechselbar. Köln & deutschlandweit.">
@@ -406,13 +407,17 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 
 /* Feedback-Video-Slider */
 .vslider-wrap{overflow:hidden;margin:6px 0 30px;-webkit-mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
-.vslider{display:flex;gap:18px;width:max-content;animation:vmarq 64s linear infinite}
+.vslider{display:flex;gap:22px;width:max-content;animation:vmarq 88s linear infinite}
 .vslider-wrap:hover .vslider{animation-play-state:paused}
 @keyframes vmarq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-.vcard{width:310px;aspect-ratio:16/9;border-radius:16px;background:linear-gradient(160deg,var(--navy-2),var(--navy));position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border:1px solid var(--line);text-decoration:none;flex-shrink:0;box-shadow:0 14px 36px rgba(22,34,59,.16)}
-.vcard .vplay{width:54px;height:54px;border-radius:50%;background:rgba(218,165,32,.16);border:2px solid var(--gold-b);color:var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
-.vcard .vcap{color:rgba(255,255,255,.82);font-size:.82rem;font-style:italic;padding:0 18px;text-align:center;line-height:1.4}
-.vcard.real{border-color:var(--gold);box-shadow:0 16px 40px rgba(218,165,32,.22)}
+.vcard{width:360px;aspect-ratio:16/10;border-radius:20px;background:linear-gradient(155deg,#16223B,#0A1628);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;border:1px solid rgba(218,165,32,.35);text-decoration:none;flex-shrink:0;box-shadow:0 18px 44px rgba(10,22,40,.28);transition:transform .4s,box-shadow .4s,border-color .4s}
+.vcard:hover{transform:translateY(-6px) scale(1.015);border-color:rgba(244,208,63,.7);box-shadow:0 0 50px rgba(218,165,32,.3),0 24px 60px rgba(10,22,40,.3)}
+.vcard::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none}
+.vcard:hover::after{opacity:1;animation:wksweep 1.1s ease}
+.vcard .vplay{width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 40% 35%,rgba(244,208,63,.38),rgba(218,165,32,.1));border:2px solid var(--gold-b);color:var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1.4rem;animation:vpulse 2.3s ease-in-out infinite}
+@keyframes vpulse{0%,100%{box-shadow:0 0 0 0 rgba(244,208,63,.45)}50%{box-shadow:0 0 0 13px rgba(244,208,63,0)}}
+.vcard .vcap{color:rgba(255,255,255,.9);font-size:1.02rem;font-family:var(--serif);font-style:italic;padding:0 24px;text-align:center;line-height:1.42}
+.vcard.real{border-color:var(--gold);box-shadow:0 18px 46px rgba(218,165,32,.26)}
 .vcard.real .vtag{position:absolute;top:10px;left:12px;font-family:var(--mont);font-size:.56rem;letter-spacing:.12em;text-transform:uppercase;color:var(--navy-2);background:linear-gradient(135deg,var(--gold-b),var(--gold));border-radius:999px;padding:4px 9px;font-weight:700}
 .tgrid-text{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
 @media(max-width:760px){.tgrid-text{grid-template-columns:1fr}}
@@ -453,26 +458,40 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 
 /* Wirkungskreis — Glaskacheln (Glasmorphismus) */
 .wkreis{display:grid !important;grid-template-columns:repeat(3,1fr);gap:16px}
-.wk-glass{display:flex;flex-direction:column;gap:9px;background:rgba(255,255,255,.5);backdrop-filter:blur(13px);-webkit-backdrop-filter:blur(13px);border:1px solid rgba(255,255,255,.78);border-radius:18px;padding:20px 18px;text-decoration:none;box-shadow:0 12px 32px rgba(22,34,59,.08);transition:transform .35s,box-shadow .35s,background .35s}
-.wk-glass:hover{transform:translateY(-6px);background:rgba(255,255,255,.74);box-shadow:0 24px 50px rgba(22,34,59,.15)}
-.wk-gico{width:46px;height:46px;border-radius:13px;background:linear-gradient(145deg,rgba(255,255,255,.85),rgba(247,231,206,.55));border:1px solid rgba(255,255,255,.9);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px rgba(168,124,10,.16),inset 0 1px 2px rgba(255,255,255,.95)}
-.wk-gico svg{width:23px;height:23px;stroke:var(--gold-d);fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
-.wk-gt{font-family:var(--serif);font-weight:700;color:var(--navy-2);font-size:1.06rem;line-height:1.2}
-.wk-gp{color:var(--ink);font-size:.9rem;line-height:1.45;flex:1;font-weight:300}
-.wk-gmore{font-family:var(--mont);font-weight:700;font-size:.72rem;letter-spacing:.04em;color:var(--gold-d)}
+.wk-glass{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:11px;background:linear-gradient(160deg,#0A1628,#16223B);border:1px solid rgba(218,165,32,.4);border-radius:18px;padding:24px 20px;text-decoration:none;box-shadow:0 16px 40px rgba(10,22,40,.22);transition:transform .4s,box-shadow .4s,border-color .4s}
+.wk-glass:hover{transform:translateY(-7px);border-color:rgba(244,208,63,.75);box-shadow:0 0 44px rgba(218,165,32,.32),0 0 90px rgba(218,165,32,.14),0 20px 46px rgba(10,22,40,.3)}
+.wk-glass::after{content:"";position:absolute;top:0;left:-85%;width:60%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none;z-index:5}
+.wk-glass:hover::after{opacity:1;animation:wksweep 1.15s cubic-bezier(.4,0,.2,1)}
+@keyframes wksweep{0%{left:-85%}100%{left:145%}}
+/* Echtes 3D-Gold-Medaillon */
+.wk-gico{position:relative;z-index:2;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 34% 26%,#FCEEB0,#EAC65C 38%,#C9952B 70%,#996C12);border:1px solid rgba(255,246,214,.75);display:flex;align-items:center;justify-content:center;box-shadow:0 9px 20px rgba(154,110,18,.5),inset 0 2px 3px rgba(255,255,255,.7),inset 0 -4px 7px rgba(120,80,5,.55);animation:wkfloat 4s ease-in-out infinite}
+.wk-gico svg{width:27px;height:27px;stroke:#3a2a06;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wkreis a:nth-child(2) .wk-gico{animation-delay:.4s}.wkreis a:nth-child(3) .wk-gico{animation-delay:.8s}.wkreis a:nth-child(4) .wk-gico{animation-delay:1.2s}.wkreis a:nth-child(5) .wk-gico{animation-delay:1.6s}.wkreis a:nth-child(6) .wk-gico{animation-delay:2s}.wkreis a:nth-child(7) .wk-gico{animation-delay:2.4s}.wkreis a:nth-child(8) .wk-gico{animation-delay:2.8s}.wkreis a:nth-child(9) .wk-gico{animation-delay:3.2s}.wkreis a:nth-child(10) .wk-gico{animation-delay:3.6s}
+@keyframes wkfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.wk-gt{position:relative;z-index:2;font-family:var(--serif);font-weight:800;color:var(--gold-b);font-size:1.7rem;line-height:1.05;letter-spacing:-.01em;padding-bottom:9px;border-bottom:1px solid rgba(218,165,32,.3)}
+.wk-gp{position:relative;z-index:2;color:rgba(255,255,255,.78);font-size:.9rem;line-height:1.46;flex:1;font-weight:300}
+.wk-gmore{position:relative;z-index:2;font-family:var(--mont);font-weight:700;font-size:.72rem;letter-spacing:.04em;color:var(--gold-b)}
 @media(max-width:860px){.wkreis{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.wkreis{grid-template-columns:1fr}}
 
 /* Feedback: zwei Reihen, Gegenrichtung, quer + hochkant */
 .vslider.rev{animation:vmarq-r 78s linear infinite}
 @keyframes vmarq-r{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-.vcard.portrait{width:190px;aspect-ratio:9/16}
+.vcard.portrait{width:236px;aspect-ratio:9/16}
 .pe-link{display:inline-flex;align-items:center;gap:7px;font-family:var(--mont);font-weight:700;font-size:.8rem;color:var(--gold-d);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 16px;margin-top:6px;transition:background .2s}
 .pe-link:hover{background:var(--champ)}
 .fb-text-h{text-align:center;font-family:var(--mont);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);font-weight:700;margin:34px 0 16px}
+
+/* === MARKEN-SIGNATUR: Schimmer + Gold/Blau-Glow auf allen Kacheln (Verbindung zur Community-Seite) === */
+.art,.featured,.wk-glass,.stufe,.key,.preis-card,.price-card,.tcard,.exp,.q3-card{position:relative}
+.art::before,.featured::before,.wk-glass::before,.stufe::before,.key::before,.preis-card::before,.price-card::before,.tcard::before,.exp::before,.q3-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.45),rgba(244,208,63,.7));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .45s;pointer-events:none;z-index:4}
+.art:hover::before,.featured:hover::before,.wk-glass:hover::before,.stufe:hover::before,.key:hover::before,.preis-card:hover::before,.price-card:hover::before,.tcard:hover::before,.exp:hover::before,.q3-card:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
+.art:hover,.featured:hover,.wk-glass:hover,.stufe:hover,.key:hover,.exp:hover,.q3-card:hover,.kc:hover,.price-card:hover,.preis-card:hover,.tcard:hover{box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+@keyframes brandshimmer{0%{background-position:0 0}100%{background-position:220% 0}}
 </style>
-</head>
+<link rel="stylesheet" href="dna.css"></head>
 <body>
+<div class="dna-left" aria-hidden="true"></div>
 
 <nav id="nav"><div class="tickerbar top"><div class="track"><span>Auf der großen <span class="hl">Bühne</span></span><span class="dot">•</span><span>im <span class="hl">Kundengespräch</span></span><span class="dot">•</span><span>am <span class="hl">Telefon</span></span><span class="dot">•</span><span>im Vier-Augen-Gespräch</span><span class="dot">•</span><span>im <span class="hl">Meeting</span></span><span class="dot">•</span><span>im Team, das wieder brennt</span><span class="dot">•</span><span>vor <span class="hl">500 Menschen</span></span><span class="dot">•</span><span>auf der <span class="hl">Messe</span></span><span class="dot">•</span><span>im <span class="hl">Radio</span></span><span class="dot">•</span><span>im <span class="hl">Podcast</span></span><span class="dot">•</span><span>im Zoom-Call</span><span class="dot">•</span><span>vor laufender Kamera</span><span class="dot">•</span><span>auf <span class="hl">Social Media</span></span><span class="dot">•</span><span>bei der <span class="hl">Firmen-Keynote</span></span><span class="dot">•</span><span>in der <span class="hl">Moderation</span></span><span class="dot">•</span><span>beim <span class="hl">Ja-Wort</span></span><span class="dot">•</span><span>in Momenten, die bleiben</span><span class="dot">•</span><span>beim Elevator Pitch</span><span class="dot">•</span><span>wenn <span class="hl">jedes Wort</span> zählt</span><span class="dot">•</span><span>in <span class="hl">180 ms</span></span><span class="dot">•</span><span>wenn <span class="hl">Vertrauen</span> entsteht</span><span class="dot">•</span><span>Empathie schlägt Algorithmus</span><span class="dot">•</span><span>Auf der großen <span class="hl">Bühne</span></span><span class="dot">•</span><span>im <span class="hl">Kundengespräch</span></span><span class="dot">•</span><span>am <span class="hl">Telefon</span></span><span class="dot">•</span><span>im Vier-Augen-Gespräch</span><span class="dot">•</span><span>im <span class="hl">Meeting</span></span><span class="dot">•</span><span>im Team, das wieder brennt</span><span class="dot">•</span><span>vor <span class="hl">500 Menschen</span></span><span class="dot">•</span><span>auf der <span class="hl">Messe</span></span><span class="dot">•</span><span>im <span class="hl">Radio</span></span><span class="dot">•</span><span>im <span class="hl">Podcast</span></span><span class="dot">•</span><span>im Zoom-Call</span><span class="dot">•</span><span>vor laufender Kamera</span><span class="dot">•</span><span>auf <span class="hl">Social Media</span></span><span class="dot">•</span><span>bei der <span class="hl">Firmen-Keynote</span></span><span class="dot">•</span><span>in der <span class="hl">Moderation</span></span><span class="dot">•</span><span>beim <span class="hl">Ja-Wort</span></span><span class="dot">•</span><span>in Momenten, die bleiben</span><span class="dot">•</span><span>beim Elevator Pitch</span><span class="dot">•</span><span>wenn <span class="hl">jedes Wort</span> zählt</span><span class="dot">•</span><span>in <span class="hl">180 ms</span></span><span class="dot">•</span><span>wenn <span class="hl">Vertrauen</span> entsteht</span><span class="dot">•</span><span>Empathie schlägt Algorithmus</span><span class="dot">•</span></div></div>
   <div class="wrap nav-in">
@@ -484,8 +503,8 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <a href="#ueber">Über mich</a>
     <a href="#ki">KI</a>
     <a href="#angebote">Angebote</a>
-    <a href="speaker.html">Speaker</a>
-    <a href="wissen.html">Wissen</a>
+    <a href='/speaker'>Speaker</a>
+    <a href='/wissen'>Wissen</a>
     <a href="#kontakt" class="btn btn-gold" style="padding:11px 22px">Erstgespräch</a>
   </div>
 </div></nav>
@@ -525,37 +544,37 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
   <span class="bekannt-ey">Bekannt aus &amp; Partner</span>
   <div class="logo-ticker"><div class="logo-track">
     <img src="assets/logos/sat1.png" class="logo-min" alt="Sat.1">
-    <img src="assets/logos/rtl.svg" alt="RTL">
-    <img src="assets/logos/dometic.png" alt="Dometic">
-    <img src="assets/logos/gsa.png" alt="GSA — German Speakers Association">
-    <img src="assets/logos/erde-dna.png" class="logo-sq" alt="MRS. B">
-    <img src="assets/logos/greator.png" alt="Greator">
-    <img src="assets/logos/speakerstars.png" alt="Speakerstars">
-    <img src="assets/logos/powerofai.png" class="logo-sq" alt="THE POWER OF AI">
-    <img src="assets/logos/blickwinkel.png" alt="Eine Frage, 7 Blickwinkel">
-    <img src="assets/logos/karrierebibel.svg" alt="Karrierebibel">
-    <img src="assets/logos/erfolg.png" alt="ERFOLG Magazin">
-    <img src="assets/logos/charisma.png" alt="Charisma Kongress">
-    <img src="assets/logos/create4we.png" class="logo-sq" alt="create4we Community">
-    <img src="assets/logos/schatten-t.png" alt="Von Schatten zu Licht e.V.">
-    <img src="assets/logos/klosterkitchen.png" class="logo-lg" alt="Kloster Kitchen">
-    <img src="assets/logos/buch-brainself.jpg" class="logo-book" alt="Buch: Brainself — Es geht um Dich selbst (Mit-Autorin)">
-    <img src="assets/logos/sat1.png" class="logo-min" aria-hidden="true" alt="Sat.1">
-    <img src="assets/logos/rtl.svg" aria-hidden="true" alt="RTL">
-    <img src="assets/logos/dometic.png" aria-hidden="true" alt="Dometic">
-    <img src="assets/logos/gsa.png" aria-hidden="true" alt="GSA — German Speakers Association">
-    <img src="assets/logos/erde-dna.png" class="logo-sq" aria-hidden="true" alt="MRS. B">
-    <img src="assets/logos/greator.png" aria-hidden="true" alt="Greator">
-    <img src="assets/logos/speakerstars.png" aria-hidden="true" alt="Speakerstars">
-    <img src="assets/logos/powerofai.png" class="logo-sq" aria-hidden="true" alt="THE POWER OF AI">
-    <img src="assets/logos/blickwinkel.png" aria-hidden="true" alt="Eine Frage, 7 Blickwinkel">
-    <img src="assets/logos/karrierebibel.svg" aria-hidden="true" alt="Karrierebibel">
-    <img src="assets/logos/erfolg.png" aria-hidden="true" alt="ERFOLG Magazin">
-    <img src="assets/logos/charisma.png" aria-hidden="true" alt="Charisma Kongress">
-    <img src="assets/logos/create4we.png" class="logo-sq" aria-hidden="true" alt="create4we Community">
-    <img src="assets/logos/schatten-t.png" aria-hidden="true" alt="Von Schatten zu Licht e.V.">
-    <img src="assets/logos/klosterkitchen.png" class="logo-lg" aria-hidden="true" alt="Kloster Kitchen">
-    <img src="assets/logos/buch-brainself.jpg" class="logo-book" aria-hidden="true" alt="Buch: Brainself — Es geht um Dich selbst (Mit-Autorin)">
+    <img src="assets/logos/rtl.svg" alt="RTL" loading="lazy">
+    <img src="assets/logos/dometic.png" alt="Dometic" loading="lazy">
+    <img src="assets/logos/gsa.png" alt="GSA — German Speakers Association" loading="lazy">
+    <img src="assets/logos/erde-dna.png" class="logo-sq" alt="MRS. B" loading="lazy">
+    <img src="assets/logos/greator.png" alt="Greator" loading="lazy">
+    <img src="assets/logos/speakerstars.png" alt="Speakerstars" loading="lazy">
+    <img src="assets/logos/powerofai.png" class="logo-sq" alt="THE POWER OF AI" loading="lazy">
+    <img src="assets/logos/blickwinkel.png" alt="Eine Frage, 7 Blickwinkel" loading="lazy">
+    <img src="assets/logos/karrierebibel.svg" alt="Karrierebibel" loading="lazy">
+    <img src="assets/logos/erfolg.png" alt="ERFOLG Magazin" loading="lazy">
+    <img src="assets/logos/charisma.png" alt="Charisma Kongress" loading="lazy">
+    <img src="assets/logos/create4we.png" class="logo-sq" alt="create4we Community" loading="lazy">
+    <img src="assets/logos/schatten-t.png" alt="Von Schatten zu Licht e.V." loading="lazy">
+    <img src="assets/logos/klosterkitchen.png" class="logo-lg" alt="Kloster Kitchen" loading="lazy">
+    <img src="assets/logos/buch-brainself.jpg" class="logo-book" alt="Buch: Brainself — Es geht um Dich selbst (Mit-Autorin)" loading="lazy">
+    <img src="assets/logos/sat1.png" class="logo-min" aria-hidden="true" alt="Sat.1" loading="lazy">
+    <img src="assets/logos/rtl.svg" aria-hidden="true" alt="RTL" loading="lazy">
+    <img src="assets/logos/dometic.png" aria-hidden="true" alt="Dometic" loading="lazy">
+    <img src="assets/logos/gsa.png" aria-hidden="true" alt="GSA — German Speakers Association" loading="lazy">
+    <img src="assets/logos/erde-dna.png" class="logo-sq" aria-hidden="true" alt="MRS. B" loading="lazy">
+    <img src="assets/logos/greator.png" aria-hidden="true" alt="Greator" loading="lazy">
+    <img src="assets/logos/speakerstars.png" aria-hidden="true" alt="Speakerstars" loading="lazy">
+    <img src="assets/logos/powerofai.png" class="logo-sq" aria-hidden="true" alt="THE POWER OF AI" loading="lazy">
+    <img src="assets/logos/blickwinkel.png" aria-hidden="true" alt="Eine Frage, 7 Blickwinkel" loading="lazy">
+    <img src="assets/logos/karrierebibel.svg" aria-hidden="true" alt="Karrierebibel" loading="lazy">
+    <img src="assets/logos/erfolg.png" aria-hidden="true" alt="ERFOLG Magazin" loading="lazy">
+    <img src="assets/logos/charisma.png" aria-hidden="true" alt="Charisma Kongress" loading="lazy">
+    <img src="assets/logos/create4we.png" class="logo-sq" aria-hidden="true" alt="create4we Community" loading="lazy">
+    <img src="assets/logos/schatten-t.png" aria-hidden="true" alt="Von Schatten zu Licht e.V." loading="lazy">
+    <img src="assets/logos/klosterkitchen.png" class="logo-lg" aria-hidden="true" alt="Kloster Kitchen" loading="lazy">
+    <img src="assets/logos/buch-brainself.jpg" class="logo-book" aria-hidden="true" alt="Buch: Brainself — Es geht um Dich selbst (Mit-Autorin)" loading="lazy">
   </div></div>
 </section>
 
@@ -595,37 +614,37 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
       <!-- 1 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel6-stimmwirkung.jpg');background-size:118%;background-position:50% 16%"></div><div class="kc-veil"></div><span class="nr">01</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Stimmwirkung</span><span class="c">Worte, die begeistern und berühren.</span><span class="s">Vom Ohr ins Herz: Voice-to-Brain.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Coaching &amp; Training</span><div class="bk-h">Wirkungsvoll reden — überall.</div><ul class="kw"><li>Wirkungsvoll &amp; gewinnbringend reden</li><li>Redeangst &amp; Lampenfieber überwinden</li><li>Stimmwirkung, Ausstrahlung &amp; Souveränität</li><li>Storytelling-Training</li><li>Sicher auf Social Media &amp; im Zoom-Call</li></ul><a class="bk-cta" href="thema-stimmwirkung.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Coaching entdecken →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Coaching &amp; Training</span><div class="bk-h">Wirkungsvoll reden — überall.</div><ul class="kw"><li>Wirkungsvoll &amp; gewinnbringend reden</li><li>Redeangst &amp; Lampenfieber überwinden</li><li>Stimmwirkung, Ausstrahlung &amp; Souveränität</li><li>Storytelling-Training</li><li>Sicher auf Social Media &amp; im Zoom-Call</li></ul><a class='bk-cta' href='/thema-stimmwirkung' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Coaching entdecken →</a></div>
       </div></div>
       <!-- 2 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel02-ki-welt.jpg');background-size:115%;background-position:50% 12%"></div><div class="kc-veil"></div><span class="nr">02</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Mensch &amp; KI · Keynote</span><span class="c">Die künstliche Intelligenz verändert die Welt.</span><span class="s">Nutze die Beschleunigung &amp; deine Menschlichkeit.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Keynote · Mensch &amp; KI</span><div class="bk-h">Unersetzbar im KI-Zeitalter.</div><ul class="kw"><li>Keynote „Mensch &amp; KI"</li><li>Wirkungskraft Mensch im KI-Zeitalter</li><li>Was nur Menschen können</li><li>Vertrauen in Sekunden (Voice-to-Brain)</li></ul><a class="bk-cta" href="thema-mensch-ki.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Keynote anfragen →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Keynote · Mensch &amp; KI</span><div class="bk-h">Unersetzbar im KI-Zeitalter.</div><ul class="kw"><li>Keynote „Mensch &amp; KI"</li><li>Wirkungskraft Mensch im KI-Zeitalter</li><li>Was nur Menschen können</li><li>Vertrauen in Sekunden (Voice-to-Brain)</li></ul><a class='bk-cta' href='/thema-mensch-ki' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Keynote anfragen →</a></div>
       </div></div>
       <!-- 3 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel03-redner-neu.jpg');background-size:106%;background-position:50% 14%"></div><div class="kc-veil"></div><span class="nr">03</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Redner-Ausbildung</span><span class="c">Wer Menschen bewegen will, muss selbst spürbar sein.</span><span class="s">Reden beginnt im Inneren. Wirkung bleibt im Kopf.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Redner-Ausbildung</span><div class="bk-h">Redner als Beruf — vier Wege.</div><div class="bk-paths"><div class="bk-path"><b>Speaker-Ausbildung</b><small>Keynote &amp; Bühne · eigenes Zertifikat</small></div><div class="bk-path"><b>Freie-Redner-Ausbildung</b><small>Zeremonien &amp; Anlässe · eigenes Zertifikat</small></div><div class="bk-path"><b>Hochzeitsredner</b><small>einzeln buchbar</small></div><div class="bk-path"><b>Trauer- &amp; Abschiedsredner</b><small>einzeln buchbar</small></div></div><a class="bk-cta" href="thema-redner-ausbildung.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Ausbildung &amp; Anlässe →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Redner-Ausbildung</span><div class="bk-h">Redner als Beruf — vier Wege.</div><div class="bk-paths"><div class="bk-path"><b>Speaker-Ausbildung</b><small>Keynote &amp; Bühne · eigenes Zertifikat</small></div><div class="bk-path"><b>Freie-Redner-Ausbildung</b><small>Zeremonien &amp; Anlässe · eigenes Zertifikat</small></div><div class="bk-path"><b>Hochzeitsredner</b><small>einzeln buchbar</small></div><div class="bk-path"><b>Trauer- &amp; Abschiedsredner</b><small>einzeln buchbar</small></div></div><a class='bk-cta' href='/thema-redner-ausbildung' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Ausbildung &amp; Anlässe →</a></div>
       </div></div>
       <!-- 4 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel04-einsteiger.jpg');background-size:120%;background-position:50% 12%"></div><div class="kc-veil"></div><span class="nr">04</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">KI für Einsteiger</span><span class="c">KI klingt kompliziert? Bei mir wird sie greifbar.</span><span class="s">Verständlich. Menschlich. Ohne Fachchinesisch.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Vortrag &amp; Workshop · Business</span><div class="bk-h">Business im Wandel — KI verständlich.</div><ul class="kw"><li>KI-Einsteiger-Vortrag (ChatGPT &amp; Generative KI)</li><li>KI-Workshop fürs Team</li><li>„Mensch &amp; KI" — unersetzbar bleiben</li><li>KI im Unternehmen einsetzen</li><li>Sicher &amp; souverän mit KI</li></ul><a class="bk-cta" href="thema-ki-einsteiger.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Vortrag &amp; Workshop anfragen →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Vortrag &amp; Workshop · Business</span><div class="bk-h">Business im Wandel — KI verständlich.</div><ul class="kw"><li>KI-Einsteiger-Vortrag (ChatGPT &amp; Generative KI)</li><li>KI-Workshop fürs Team</li><li>„Mensch &amp; KI" — unersetzbar bleiben</li><li>KI im Unternehmen einsetzen</li><li>Sicher &amp; souverän mit KI</li></ul><a class='bk-cta' href='/thema-ki-einsteiger' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Vortrag &amp; Workshop anfragen →</a></div>
       </div></div>
       <!-- 5 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel05-moderation.jpg');background-size:104%;background-position:50% 16%"></div><div class="kc-veil"></div><span class="nr">05</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Moderation</span><span class="c">Programme vergisst man. Was bleibt von deinem Event?</span><span class="s">Die Stimme, die durch den Abend trägt.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Moderation · VoiceOver</span><div class="bk-h">Die Stimmung im Raum macht den Abend.</div><span class="bk-note">Ich begleite dich, wo deine Botschaft das Publikum berühren soll — online oder live.</span><ul class="kw"><li>Event-Moderation (Gala, Tagung, Kongress)</li><li>Vortrags- &amp; Workshop-Begleitung</li><li>VoiceOver &amp; Werbespot</li></ul><a class="bk-cta" href="thema-moderation.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Für deinen Anlass anfragen →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Moderation · VoiceOver</span><div class="bk-h">Die Stimmung im Raum macht den Abend.</div><span class="bk-note">Ich begleite dich, wo deine Botschaft das Publikum berühren soll — online oder live.</span><ul class="kw"><li>Event-Moderation (Gala, Tagung, Kongress)</li><li>Vortrags- &amp; Workshop-Begleitung</li><li>VoiceOver &amp; Werbespot</li></ul><a class='bk-cta' href='/thema-moderation' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Für deinen Anlass anfragen →</a></div>
       </div></div>
       <!-- 6 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel06-story.jpg');background-size:130%;background-position:50% 10%"></div><div class="kc-veil"></div><span class="nr">06</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Rhetorik &amp; Storytelling</span><span class="c">Stell dir vor: deine Worte bleiben im Kopf verankert.</span><span class="s">Sprich so, dass man dich nie wieder vergisst.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Rhetorik &amp; Storytelling</span><div class="bk-h">Reden, die im Kopf bleiben.</div><ul class="kw"><li>Rhetorik-Training &amp; Storytelling</li><li>Überzeugend präsentieren</li><li>Frei &amp; selbstbewusst reden</li><li>Audio-/Aufnahme-Training</li><li>Workshops souverän leiten</li></ul><a class="bk-cta" href="thema-storytelling.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Training entdecken →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Rhetorik &amp; Storytelling</span><div class="bk-h">Reden, die im Kopf bleiben.</div><ul class="kw"><li>Rhetorik-Training &amp; Storytelling</li><li>Überzeugend präsentieren</li><li>Frei &amp; selbstbewusst reden</li><li>Audio-/Aufnahme-Training</li><li>Workshops souverän leiten</li></ul><a class='bk-cta' href='/thema-storytelling' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Training entdecken →</a></div>
       </div></div>
       <!-- 7 -->
       <div class="kc" onclick="this.classList.toggle('flip')"><div class="kc-in">
         <div class="kc-face kc-front"><div class="kc-photo" style="background-image:url('assets/kachel07-positionierung2.jpg');background-size:100%;background-position:50% 12%"></div><div class="kc-veil"></div><span class="nr">07</span><button class="audio" type="button" aria-label="Hörprobe abspielen" onclick="event.stopPropagation()"><span class="kc-mic"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="#B8860B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="albl">Lausche mir</span></button><span class="e">Positionierung</span><span class="c">Verwandle deine Stärken in eine Botschaft,</span><span class="s">die Menschen verstehen — und der sie vertrauen.</span></div>
-        <div class="kc-face kc-back"><span class="bk-e">Positionierung · Personal Brand</span><div class="bk-h">Unverwechselbar werden.</div><ul class="kw"><li>Positionierung finden</li><li>Personal Brand &amp; Markenaufbau</li><li>Story &amp; Performance</li><li>Elevator Pitch entwickeln</li></ul><a class="bk-cta" href="thema-positionierung.html" onclick="event.stopPropagation()" style="text-decoration:none">▶ Klarheit finden →</a></div>
+        <div class="kc-face kc-back"><span class="bk-e">Positionierung · Personal Brand</span><div class="bk-h">Unverwechselbar werden.</div><ul class="kw"><li>Positionierung finden</li><li>Personal Brand &amp; Markenaufbau</li><li>Story &amp; Performance</li><li>Elevator Pitch entwickeln</li></ul><a class='bk-cta' href='/thema-positionierung' onclick='event.stopPropagation()' style='text-decoration:none'>▶ Klarheit finden →</a></div>
       </div></div>
     </div>
   </div>
@@ -716,7 +735,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
           <p class="wstory-verbs">bewege · begeistere · überzeuge · gewinne · berühre</p>
           <div class="wmedia"><span class="wmedia-ic">▶</span><span class="wmedia-lbl">Bild / Video — Platzhalter (später austauschbar)</span></div>
           <div class="wstory-tags">Keynote · Redner-Ausbildung · Moderation · Rhetorik &amp; Storytelling</div>
-          <a href="speaker.html" class="wgo" style="display:inline-block;margin-top:12px">→ Den ganzen Speaker-Bereich lesen</a>
+          <a class='wgo' href='/speaker' style='display:inline-block;margin-top:12px'>→ Den ganzen Speaker-Bereich lesen</a>
           </div>
           <div class="wview v-back">
             <div class="wfaq">
@@ -739,16 +758,16 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 
                     <span class="wkreis-label">Mein Wirkungskreis — wo darf ich dich stärken?</span>
           <div class="wkreis">
-            <a class="wk-glass" href="thema-stimmwirkung.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="wk-gt">Stimme &amp; Sprechwirkung</span><span class="wk-gp">Klingst du austauschbar? Entdecke, wie deine Stimme dein stärkstes Markenzeichen wird.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="speaker.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 3v5"/><path d="M7.5 8h9l-1.5 12h-6z"/><line x1="5.5" y1="20.5" x2="18.5" y2="20.5"/></svg></span><span class="wk-gt">Keynote &amp; Bühne</span><span class="wk-gp">Du redest — aber bleibt es hängen? Entdecke die Keynote, die dein Publikum nie vergisst.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-mensch-ki.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></svg></span><span class="wk-gt">Mensch &amp; KI</span><span class="wk-gp">Angst, dass KI dich ersetzt? Entdecke, wie du sie nutzt — und unersetzbar bleibst.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-storytelling.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M4 5h7v15H4z"/><path d="M13 5h7v15h-7z"/></svg></span><span class="wk-gt">Storytelling</span><span class="wk-gp">Keiner merkt sich deine Fakten? Entdecke Geschichten, die im Kopf bleiben.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-positionierung.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="15.5,8.5 12.5,12.5 8.5,15.5 11.5,11.5"/></svg></span><span class="wk-gt">Positionierung</span><span class="wk-gp">Austauschbar im Markt? Entdecke deinen einen Satz, der dich unverwechselbar macht.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-redner-ausbildung.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.3 2.7 3 6 3s6-1.7 6-3v-5"/></svg></span><span class="wk-gt">Redner-Ausbildung</span><span class="wk-gp">Du willst auf die Bühne? Entdecke deinen Weg von der Angst zur Wirkung.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-ki-einsteiger.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.4"/><path d="M12 3.5v2.5M12 18v2.5M3.5 12h2.5M18 12h2.5M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M17.7 6.3l-1.8 1.8M8.1 15.9l-1.8 1.8"/></svg></span><span class="wk-gt">KI für Einsteiger</span><span class="wk-gp">KI fühlt sich fremd an? Entdecke sie verständlich — in deinem Tempo.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-moderation.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M3 12c2.5-5 5 5 7.5 0S18 7 21 12"/><path d="M3 16.5c2.5-5 5 5 7.5 0S18 11.5 21 16.5"/></svg></span><span class="wk-gt">Moderation</span><span class="wk-gp">Dein Event soll tragen? Entdecke den roten Faden, der den Abend hält.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="produkte.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a4.5 4.5 0 0 1 9-2 4.5 4.5 0 0 1 9 2c-2 4.5-9 9-9 9z"/></svg></span><span class="wk-gt">Coaching &amp; Mentoring</span><span class="wk-gp">Du spürst, da ist mehr in dir? Entdecke deine Wirkungskraft — 1:1.</span><span class="wk-gmore">Lösung entdecken →</span></a>
-            <a class="wk-glass" href="thema-redner-ausbildung.html"><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="14.5" r="5.5"/><path d="M9 6.5 12 3l3 3.5"/></svg></span><span class="wk-gt">Freie Rede &amp; Anlässe</span><span class="wk-gp">Ein Moment, der bleiben muss? Entdecke Worte, die berühren — Hochzeit, Trauer, Anlass.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-stimmwirkung'><span class="wk-gico"><svg viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><line x1="12" y1="17.5" x2="12" y2="21"/></svg></span><span class="wk-gt">Stimme</span><span class="wk-gp">Klingst du austauschbar? Entdecke, wie deine Stimme dein stärkstes Markenzeichen wird.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/speaker'><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 3v5"/><path d="M7.5 8h9l-1.5 12h-6z"/><line x1="5.5" y1="20.5" x2="18.5" y2="20.5"/></svg></span><span class="wk-gt">Bühne</span><span class="wk-gp">Du redest — aber bleibt es hängen? Entdecke die Keynote, die dein Publikum nie vergisst.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-mensch-ki'><span class="wk-gico"><svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v3M14 3v3M10 18v3M14 18v3M3 10h3M3 14h3M18 10h3M18 14h3"/></svg></span><span class="wk-gt">Unersetzbar</span><span class="wk-gp">Angst, dass KI dich ersetzt? Entdecke, wie du sie nutzt — und unersetzbar bleibst.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-storytelling'><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M4 5h7v15H4z"/><path d="M13 5h7v15h-7z"/></svg></span><span class="wk-gt">Story</span><span class="wk-gp">Keiner merkt sich deine Fakten? Entdecke Geschichten, die im Kopf bleiben.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-positionierung'><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><polygon points="15.5,8.5 12.5,12.5 8.5,15.5 11.5,11.5"/></svg></span><span class="wk-gt">Position</span><span class="wk-gp">Austauschbar im Markt? Entdecke deinen einen Satz, der dich unverwechselbar macht.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-redner-ausbildung'><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.3 2.7 3 6 3s6-1.7 6-3v-5"/></svg></span><span class="wk-gt">Redner</span><span class="wk-gp">Du willst auf die Bühne? Entdecke deinen Weg von der Angst zur Wirkung.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-ki-einsteiger'><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.4"/><path d="M12 3.5v2.5M12 18v2.5M3.5 12h2.5M18 12h2.5M6.3 6.3l1.8 1.8M15.9 15.9l1.8 1.8M17.7 6.3l-1.8 1.8M8.1 15.9l-1.8 1.8"/></svg></span><span class="wk-gt">KI</span><span class="wk-gp">KI fühlt sich fremd an? Entdecke sie verständlich — in deinem Tempo.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-moderation'><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M3 12c2.5-5 5 5 7.5 0S18 7 21 12"/><path d="M3 16.5c2.5-5 5 5 7.5 0S18 11.5 21 16.5"/></svg></span><span class="wk-gt">Moderation</span><span class="wk-gp">Dein Event soll tragen? Entdecke den roten Faden, der den Abend hält.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/produkte'><span class="wk-gico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9a4.5 4.5 0 0 1 9-2 4.5 4.5 0 0 1 9 2c-2 4.5-9 9-9 9z"/></svg></span><span class="wk-gt">Coaching</span><span class="wk-gp">Du spürst, da ist mehr in dir? Entdecke deine Wirkungskraft — 1:1.</span><span class="wk-gmore">Lösung entdecken →</span></a>
+            <a class='wk-glass' href='/thema-redner-ausbildung'><span class="wk-gico"><svg viewBox="0 0 24 24"><circle cx="12" cy="14.5" r="5.5"/><path d="M9 6.5 12 3l3 3.5"/></svg></span><span class="wk-gt">Anlässe</span><span class="wk-gp">Ein Moment, der bleiben muss? Entdecke Worte, die berühren — Hochzeit, Trauer, Anlass.</span><span class="wk-gmore">Lösung entdecken →</span></a>
           </div>
 
           <div class="slim2-stats">ca. 2.300 Transformationen · ca. 35 Jahre Erfahrung · Voice-to-Brain®-Methode · Autorin</div>
@@ -767,7 +786,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <div class="sh reveal"><span class="eyebrow">Meine Methode</span><h2>Voice-to-Brain</h2><p>Blitzschnell vom Ohr ins Herz — weil <b>Emotionen alles entscheiden</b>. In 7 Schritten mache ich aus deiner Persönlichkeit deine stärkste Währung.</p></div>
     <div class="reveal" style="max-width:540px;margin:4px auto 38px;text-align:center">
       <div style="position:relative;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(22,34,59,.16);border:1px solid var(--line)">
-        <img src="assets/buehne-stage-wide.jpg" alt="Claudia Conen live auf der Bühne mit dem Voice-to-Brain-Gehirn" style="width:100%;display:block">
+        <img src="assets/buehne-stage-wide.jpg" alt="Claudia Conen live auf der Bühne mit dem Voice-to-Brain-Gehirn" style="width:100%;display:block" loading="lazy">
         <button class="voice-btn" type="button" onclick="vbToggle(this)"><span class="vico" aria-hidden="true">▶</span><span class="vl">Hör mich</span></button>
         <audio class="vaud" preload="none" src="assets/voice-gehirn.m4a"></audio>
       </div>
@@ -881,9 +900,9 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
       <p class="pull">Eine Frau kam mit 50 Jahren Redeangst zu mir. Heute steht sie auf der Bühne — und wird gehört.</p>
       <p>Als Keynote-Speakerin, KI-Managerin und Voice-to-Brain-Expertin mache ich Menschen im KI-Zeitalter unverwechselbar. Vier Bücher, große Bühnen, bekannt aus „Power of AI" — aber am meisten brenne ich für den Moment, in dem ein Mensch seine eigene Wirkung zum ersten Mal spürt. Denn das ist das Einzige, was keine KI dir je nehmen kann.</p>
       <p class="pull">Vertrauen entsteht durch Menschlichkeit. Das ist meine Mission.</p>
-      <a href="#kontakt" class="btn btn-gold" style="margin-top:.4rem">Lerne mich im Erstgespräch kennen</a> <a href="ueber-mich.html" class="btn btn-ghost" style="margin-top:.4rem">Meine ganze Geschichte →</a>
+      <a href="#kontakt" class="btn btn-gold" style="margin-top:.4rem">Lerne mich im Erstgespräch kennen</a> <a class='btn btn-ghost' href='/ueber-mich' style='margin-top:.4rem'>Meine ganze Geschichte →</a>
     </div>
-    <div class="reveal d1"><img src="assets/fotos/portrait-hero.jpg" alt="Claudia Conen — Porträt" style="width:100%;border-radius:20px;box-shadow:0 28px 70px rgba(22,34,59,.18)"></div>
+    <div class="reveal d1"><img src="assets/fotos/portrait-hero.jpg" alt="Claudia Conen — Porträt" style="width:100%;border-radius:20px;box-shadow:0 28px 70px rgba(22,34,59,.18)" loading="lazy"></div>
   </div>
 </section>
 
@@ -891,7 +910,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
   <div class="wrap">
     <div class="sh reveal"><span class="eyebrow">Echte Stimmen</span><h2>Menschen kaufen von Menschen</h2><p>Sieh &amp; hör, was Menschen nach der Zusammenarbeit sagen.</p></div>
     <a class="pe-link" href="https://www.provenexpert.com/de-de/conen/" target="_blank" rel="noopener" style="display:flex;width:max-content;margin:0 auto 6px">★ Bewertungen auf ProvenExpert</a>
-    <div class="vslider-wrap reveal"><div class="vslider"><a class="vcard real" href="https://vimeo.com/896891693" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">„Endlich werde ich gehört — und gebucht."</div></a><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Kundin Bühne — „Meine Keynote bleibt im Kopf."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Redner — „In einem Satz, wofür ich stehe."]</div></div><a class="vcard real" href="https://vimeo.com/896891693" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">„Endlich werde ich gehört — und gebucht."</div></a><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Kundin Bühne — „Meine Keynote bleibt im Kopf."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Redner — „In einem Satz, wofür ich stehe."]</div></div></div></div>
+    <div class="vslider-wrap reveal"><div class="vslider"><a class="vcard real" href="https://vimeo.com/896891693" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">„Endlich werde ich gehört — und gebucht."</div></a><a class="vcard real" href="https://vimeo.com/1144287147" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">Kundenstimme — Video ansehen</div></a><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Redner — „In einem Satz, wofür ich stehe."]</div></div><a class="vcard real" href="https://vimeo.com/896891693" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">„Endlich werde ich gehört — und gebucht."</div></a><a class="vcard real" href="https://vimeo.com/1144287147" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">Kundenstimme — Video ansehen</div></a><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO quer: Redner — „In einem Satz, wofür ich stehe."]</div></div></div></div>
     <div class="vslider-wrap reveal"><div class="vslider rev"><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: kurzes Testimonial]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Vorher/Nachher-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Teilnehmer-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Bühnen-Moment]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Coaching-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Event-Feedback]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: kurzes Testimonial]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Vorher/Nachher-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Teilnehmer-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Bühnen-Moment]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Coaching-Stimme]</div></div><div class="vcard portrait"><div class="vplay">▶</div><div class="vcap">[REEL hochkant: Event-Feedback]</div></div></div></div>
     <div class="fb-text-h">In ihren eigenen Worten</div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Redner — „In einem Satz, wofür ich stehe."]</div></div><a class="vcard real" href="https://vimeo.com/896891693" target="_blank" rel="noopener"><span class="vtag">Echtes Video</span><div class="vplay">▶</div><div class="vcap">„Endlich werde ich gehört — und gebucht."</div></a><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Kundin Bühne — „Meine Keynote bleibt im Kopf."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Coach — „Von der Redeangst auf die Bühne."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Unternehmen — „Unser Team klingt wie ein Team."]</div></div><div class="vcard"><div class="vplay">▶</div><div class="vcap">[VIDEO: Redner — „In einem Satz, wofür ich stehe."]</div></div></div></div>
     <div class="tgrid-text reveal">
@@ -912,7 +931,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
       <div class="price-card"><span class="pc-tag">Ausbildung</span><h3>Redner-Ausbildung</h3><div class="pc-price">ab 4.990 €<small>individuell</small></div><ul><li>Speaker- oder Freie-Redner-Weg</li><li>Eigenes Zertifikat</li><li>Von der Idee bis zur Bühne</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Mehr erfahren</a></div>
     </div>
     <p class="price-note">Alle Preise netto &amp; individuell auf dein Ziel zugeschnitten. <b>VIP-Begleitung &amp; Inhouse-Programme auf Anfrage.</b></p>
-    <div style="text-align:center;margin-top:28px"><a href="produkte.html" class="btn btn-gold">Alle Angebote &amp; Preise ansehen →</a></div>
+    <div style="text-align:center;margin-top:28px"><a class='btn btn-gold' href='/produkte'>Alle Angebote &amp; Preise ansehen →</a></div>
   </div>
 </section>
 
@@ -962,7 +981,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 <footer>
   <div class="wrap foot-in">
     <div><a href="#" class="brand">Claudia <b>Conen</b></a><div class="sig">Hörbare Persönlichkeit · Wirkungskraft Mensch im KI-Zeitalter</div></div>
-    <div class="foot-legal">© 2026 Claudia Conen · Köln<br><a href="produkte.html">Angebote</a> · <a href="speaker.html">Speaker</a> · <a href="speakerausbildung.html">Speaker Academy</a> · <a href="ki-und-mensch.html">Mensch &amp; KI</a> · <a href="ueber-mich.html">Über mich</a> · <a href="wissen.html">Wissensbibliothek</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></div>
+    <div class="foot-legal">© 2026 Claudia Conen · Köln<br><a href='/produkte'>Angebote</a> · <a href='/speaker'>Speaker</a> · <a href='/speakerausbildung'>Speaker Academy</a> · <a href='/ki-und-mensch'>Mensch &amp; KI</a> · <a href='/ueber-mich'>Über mich</a> · <a href='/wissen'>Wissensbibliothek</a> · <a href='/impressum'>Impressum</a> · <a href='/datenschutz'>Datenschutz</a></div>
   </div>
 </footer>
 
@@ -1035,7 +1054,7 @@ function cardAudio(el){var src=el.getAttribute('data-audio')||'assets/claudia-vo
 </div>
 <!-- Cookie-Consent -->
 <div class="cookie" id="cookie" style="display:none">
-  <span>Diese Website nutzt Cookies für die bestmögliche Erfahrung. <a href="datenschutz.html">Mehr erfahren</a></span>
+  <span>Diese Website nutzt Cookies für die bestmögliche Erfahrung. <a href='/datenschutz'>Mehr erfahren</a></span>
   <button class="cbtn cyes" onclick="ckSet()">Akzeptieren</button>
   <button class="cbtn cno" onclick="ckSet()">Nur Notwendige</button>
 </div>

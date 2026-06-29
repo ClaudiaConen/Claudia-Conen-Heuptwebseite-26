@@ -2,11 +2,23 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Angebote & Produkte — Claudia Conen, „Die Umsatzstimme"</title>
 <meta name="description" content="Dein Weg. Dein Tempo. Deine Transformation. Vom Klarheitsgespräch über die Voice-to-Brain®-WhatsApp-Journey bis zur Keynote — finde das Angebot, das zu dir passt.">
 <meta name="keywords" content="Claudia Conen, Voice-to-Brain, Coaching, WhatsApp-Journey, Speaker Academy, Keynote buchen, Klarheitsgespräch, Redeangst, Selbstvertrauen">
 <link rel="canonical" href="https://claudiaconen.com/produkte.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Claudia Conen">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Angebote & Produkte — Claudia Conen, „Die Umsatzstimme"">
+<meta property="og:description" content="Dein Weg. Dein Tempo. Deine Transformation. Vom Klarheitsgespräch über die Voice-to-Brain®-WhatsApp-Journey bis zur Keynote — finde das Angebot, das zu dir passt.">
+<meta property="og:url" content="https://claudiaconen.com/produkte.html">
+<meta property="og:image" content="https://claudiaconen.com/assets/fotos/portrait-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Angebote & Produkte — Claudia Conen, „Die Umsatzstimme"">
+<meta name="twitter:description" content="Dein Weg. Dein Tempo. Deine Transformation. Vom Klarheitsgespräch über die Voice-to-Brain®-WhatsApp-Journey bis zur Keynote — finde das Angebot, das zu dir passt.">
+<meta name="twitter:image" content="https://claudiaconen.com/assets/fotos/portrait-hero.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -58,9 +70,17 @@ h1{font-family:var(--serif);font-size:clamp(2.1rem,4.6vw,3.3rem);color:var(--nav
 footer{background:var(--navy-2);color:rgba(255,255,255,.75);padding:38px 0;text-align:center;font-size:.85rem}
 footer a{color:var(--gold-b);text-decoration:none;margin:0 10px}
 @media(max-width:680px){.stufe-grid{grid-template-columns:1fr}.stufe .preis{text-align:left}.wochen{grid-template-columns:1fr}}
+
+/* === MARKEN-SIGNATUR: Schimmer + Gold/Blau-Glow auf allen Kacheln (Verbindung zur Community-Seite) === */
+.art,.featured,.wk-glass,.stufe,.key,.preis-card,.price-card,.tcard,.exp,.q3-card{position:relative}
+.art::before,.featured::before,.wk-glass::before,.stufe::before,.key::before,.preis-card::before,.price-card::before,.tcard::before,.exp::before,.q3-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.45),rgba(244,208,63,.7));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .45s;pointer-events:none;z-index:4}
+.art:hover::before,.featured:hover::before,.wk-glass:hover::before,.stufe:hover::before,.key:hover::before,.preis-card:hover::before,.price-card:hover::before,.tcard:hover::before,.exp:hover::before,.q3-card:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
+.art:hover,.featured:hover,.wk-glass:hover,.stufe:hover,.key:hover,.exp:hover,.q3-card:hover,.kc:hover,.price-card:hover,.preis-card:hover,.tcard:hover{box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+@keyframes brandshimmer{0%{background-position:0 0}100%{background-position:220% 0}}
 </style>
-</head>
+<link rel="stylesheet" href="dna.css"></head>
 <body>
+<div class="dna-left" aria-hidden="true"></div>
 <div class="top"><div class="top-in">
   <a href="index.html" class="brand">Claudia <b>Conen</b></a>
   <a href="index.html" class="back">← Zur Startseite</a>

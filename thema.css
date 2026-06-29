@@ -16,7 +16,7 @@ body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-heigh
 .killer{font-family:var(--serif);font-style:italic;color:var(--gold-d);font-size:clamp(1.2rem,2.4vw,1.55rem);margin:14px 0}
 /* Sections */
 .sec{padding:clamp(2.4rem,5vw,3.6rem) 0}
-.sec.tint{background:linear-gradient(180deg,var(--pure),var(--bone));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec.tint{background:linear-gradient(180deg,var(--pure),#EEF4FC);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sh{text-align:center;max-width:680px;margin:0 auto 2rem}
 .sh h2{font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--navy-2);font-weight:700;margin:.4rem 0}
 .sh p{color:var(--ink);font-size:1.05rem}
@@ -28,6 +28,44 @@ body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-heigh
 .checks{max-width:760px;margin:0 auto;list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
 .checks li{position:relative;padding:6px 0 6px 30px;color:var(--navy-2);font-size:1.04rem}
 .checks li::before{content:'✓';position:absolute;left:0;top:6px;color:var(--gold-d);font-weight:700;font-size:1.1rem}
+
+/* ===== Augen-Hero: wechselnde Gesichtsausschnitte (Augen→Nase), langsames Durchblenden ===== */
+.eye-hero{position:relative;max-width:1000px;margin:16px auto 0;border-radius:22px;overflow:hidden;aspect-ratio:16/7;box-shadow:0 26px 64px rgba(22,34,59,.20);border:1px solid var(--line)}
+.eye-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;opacity:0;animation:eyecycle 31.5s infinite}
+.eye-slide:nth-child(1){animation-delay:0s}
+.eye-slide:nth-child(2){animation-delay:4.5s}
+.eye-slide:nth-child(3){animation-delay:9s}
+.eye-slide:nth-child(4){animation-delay:13.5s}
+.eye-slide:nth-child(5){animation-delay:18s}
+.eye-slide:nth-child(6){animation-delay:22.5s}
+.eye-slide:nth-child(7){animation-delay:27s}
+@keyframes eyecycle{0%{opacity:0}2%{opacity:1}11.5%{opacity:1}14.29%{opacity:0}100%{opacity:0}}
+.eye-head{max-width:900px;margin:22px auto 0;text-align:center;font-family:var(--serif);font-size:clamp(1.5rem,3.4vw,2.3rem);color:var(--navy-2);line-height:1.18}
+.eye-head b{color:var(--gold-d);font-weight:800}
+.eye-sub{text-align:center;margin:8px auto 0;font-size:1.05rem;color:var(--ink)}
+@media(max-width:600px){.eye-hero{aspect-ratio:16/10}}
+
+/* ===== Vertrauen: kompakte Zahlen-Leiste ===== */
+.trust-row{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.trust-row .tn{font-family:var(--serif);font-size:clamp(1.7rem,3.8vw,2.5rem);color:var(--gold-d);font-weight:800;line-height:1}
+.trust-row .tl{font-family:var(--mont);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-top:7px;line-height:1.3}
+@media(max-width:700px){.trust-row{grid-template-columns:1fr 1fr;gap:24px 12px}}
+/* ===== Social Proof: echte Stimmen (kompakt) ===== */
+.pe-star{display:inline-flex;gap:7px;align-items:center;margin:0 auto 20px;font-family:var(--mont);font-weight:700;font-size:.82rem;color:var(--gold-d);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 20px;background:var(--pure)}
+.pe-star:hover{background:var(--champ)}
+.proof-vids{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:720px;margin:0 auto 18px}
+.vmini{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,var(--navy),var(--navy-2));border:1px solid rgba(218,165,32,.42);color:#fff;text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:18px;text-align:center;transition:transform .35s,box-shadow .35s}
+.vmini:hover{transform:translateY(-4px);box-shadow:0 0 40px rgba(218,165,32,.28)}
+.vmini .vtag{position:absolute;top:10px;left:10px;font-family:var(--mont);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-2);background:linear-gradient(135deg,var(--gold),var(--gold-b));padding:3px 9px;border-radius:999px;font-weight:700}
+.vmini .play{width:50px;height:50px;border-radius:50%;border:2px solid var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--gold-b);flex-shrink:0}
+.vmini .vc{font-size:.96rem;color:rgba(255,255,255,.9);line-height:1.4;font-family:var(--serif);font-style:italic}
+.proof-quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:0 auto}
+.pq{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 12px 30px rgba(22,34,59,.06)}
+.pq .q{font-family:var(--serif);font-style:italic;color:var(--navy-2);font-size:1.04rem;line-height:1.45}
+.pq .who{display:flex;align-items:center;gap:10px;margin-top:14px}
+.pq .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2);display:flex;align-items:center;justify-content:center;font-family:var(--mont);font-weight:700;font-size:.72rem;flex-shrink:0}
+.pq .w{font-family:var(--mont);font-size:.74rem;color:var(--ink);font-weight:600}
+@media(max-width:760px){.proof-vids,.proof-quotes{grid-template-columns:1fr}}
 /* Flip cards (Frage -> Antwort) */
 .flip-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
 .flip{perspective:1400px;height:230px;cursor:pointer}
@@ -44,9 +82,46 @@ body{background:var(--cream);color:var(--ink);font-family:var(--sans);line-heigh
 .foto-platzhalter{background:linear-gradient(135deg,#fdf8ef,#f0ebe3);border:2px dashed rgba(184,151,74,.5);border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2rem;color:var(--gold-d);font-style:italic;text-align:center;gap:.4rem;margin:0 auto;max-width:820px;aspect-ratio:16/7}
 .foto-platzhalter span:first-child{font-size:2.4rem;opacity:.5}
 /* CTA */
-.cta-band{text-align:center;padding:clamp(2.4rem,5vw,3.6rem) 24px;background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:24px;margin:36px auto;max-width:1000px}
+.cta-band{position:relative;overflow:hidden;text-align:center;padding:clamp(2.6rem,5vw,3.8rem) 24px;background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:24px;margin:36px auto;max-width:1000px;border:1px solid rgba(218,165,32,.4);box-shadow:0 24px 60px rgba(10,22,40,.32),0 0 60px rgba(218,165,32,.12);animation:ctafloat 6s ease-in-out infinite}
+/* Gold, das langsam von unten aufgeht */
+.cta-band::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(130% 130% at 50% 125%,rgba(218,165,32,.42),rgba(218,165,32,.12) 45%,transparent 65%);opacity:.55;animation:ctaglow 5s ease-in-out infinite;pointer-events:none;z-index:1}
+/* Glas-Schimmer, der periodisch durchzieht */
+.cta-band::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;background:linear-gradient(90deg,transparent,rgba(244,208,63,.30),rgba(255,255,255,.18),transparent);transform:skewX(-18deg);pointer-events:none;z-index:1;animation:ctasweep 6.5s ease-in-out infinite}
+.cta-band>*{position:relative;z-index:2}
 .cta-band h2{font-family:var(--serif);color:#fff;font-size:clamp(1.5rem,3vw,2.1rem);margin-bottom:8px}
-.cta-band p{color:rgba(255,255,255,.82);margin-bottom:20px}
+.cta-band h2 .cta-gold{color:var(--gold-b);font-style:italic}
+.cta-band p{color:rgba(255,255,255,.85);margin-bottom:20px}
+@keyframes ctafloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes ctaglow{0%,100%{opacity:.4}50%{opacity:.8}}
+@keyframes ctasweep{0%{left:-60%}45%,100%{left:135%}}
+
+/* ===== Navy Spotlight-Kacheln: Wow-Anker, Effekte laufen AUTOMATISCH (auch am Handy ohne Hover) ===== */
+.spotlight{position:relative;overflow:hidden;margin:34px auto;max-width:1000px;padding:clamp(2rem,4.5vw,3rem) clamp(1.5rem,4vw,2.8rem);background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:24px;border:1px solid rgba(218,165,32,.42);box-shadow:0 24px 60px rgba(10,22,40,.32),0 0 60px rgba(218,165,32,.12);animation:ctafloat 7s ease-in-out infinite}
+.spotlight::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(130% 130% at 50% 122%,rgba(218,165,32,.42),rgba(218,165,32,.10) 45%,transparent 66%);opacity:.5;animation:ctaglow 5.5s ease-in-out infinite;pointer-events:none;z-index:1}
+.spotlight::after{content:"";position:absolute;top:0;left:-60%;width:45%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.4),transparent);transform:skewX(-18deg);pointer-events:none;z-index:1;animation:ctasweep 7s ease-in-out infinite}
+.spotlight>*{position:relative;z-index:2}
+.spotlight .sh{max-width:680px}
+.spotlight .ey{color:var(--gold-b)}
+.spotlight h2,.spotlight h3{font-family:var(--serif);color:#fff}
+.spotlight .sh p,.spotlight>p{color:rgba(255,255,255,.85)}
+.spot-statement{text-align:center;padding:clamp(2.2rem,5vw,3.4rem) 24px}
+.spot-statement .big{font-family:var(--serif);font-weight:700;font-size:clamp(2rem,5.2vw,3.1rem);line-height:1.12;color:#fff;margin:0}
+.spot-statement .big .g{color:var(--gold-b)}
+.spot-statement .sub{margin-top:12px;font-size:1.05rem;color:rgba(255,255,255,.82)}
+.spot-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.spot-tile{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.035));border:1px solid rgba(218,165,32,.34);border-radius:16px;padding:24px 22px;transition:transform .35s,border-color .35s,box-shadow .35s}
+.spot-tile:hover{transform:translateY(-5px);border-color:rgba(244,208,63,.6);box-shadow:0 0 36px rgba(218,165,32,.25)}
+.spot-tile .tn{position:absolute;top:18px;right:20px;font-family:var(--serif);font-size:2.1rem;color:rgba(244,208,63,.5);font-weight:800;line-height:1}
+.spot-tile h3{font-family:var(--serif);color:#fff;font-size:1.14rem;margin:14px 0 8px;line-height:1.25}
+.spot-tile p{color:rgba(255,255,255,.84);font-size:.98rem;line-height:1.62;margin:0}
+/* Hochwertiges Gold-Icon mit 3D-Tiefe, schwebt sanft */
+.ic3d{width:54px;height:54px;display:block;filter:drop-shadow(0 6px 10px rgba(218,165,32,.4)) drop-shadow(0 1px 0 rgba(255,255,255,.25));animation:icfloat 4s ease-in-out infinite}
+.spot-tile:nth-child(2) .ic3d{animation-delay:.6s}.spot-tile:nth-child(3) .ic3d{animation-delay:1.2s}
+@keyframes icfloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-7px) rotate(-2deg)}}
+@media(max-width:760px){.spot-grid{grid-template-columns:1fr}}
+
+/* Scroll-Trigger: beim Erscheinen zieht ein Glas-Schimmer + Gold durch (am Handy sichtbar) */
+.qa.in::after{opacity:1;animation:glasssweep 1.45s cubic-bezier(.4,0,.2,1) .12s 1}
 .btn{font-family:var(--mont);font-weight:700;font-size:.86rem;text-decoration:none;border-radius:999px;padding:14px 30px;background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2);display:inline-block;box-shadow:0 10px 26px rgba(218,165,32,.28);transition:transform .2s,box-shadow .25s}
 .btn:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(218,165,32,.4)}
 .btn-ghost{background:none;border:1px solid var(--gold-d);color:var(--gold-d);box-shadow:none}
@@ -64,3 +139,68 @@ footer a{color:var(--gold-b);text-decoration:none;margin:0 8px}
 @media(max-width:560px){.flip-grid{grid-template-columns:1fr}}
 
 .thema-hero-img{width:100%;max-width:860px;display:block;margin:0 auto;border-radius:18px;box-shadow:0 24px 60px rgba(22,34,59,.16);border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover}
+
+/* === MARKEN-SIGNATUR: Schimmer + Gold/Blau-Glow auf allen Kacheln (Verbindung zur Community-Seite) === */
+.art,.featured,.wk-glass,.stufe,.key,.preis-card,.price-card,.tcard,.exp,.q3-card{position:relative}
+.art::before,.featured::before,.wk-glass::before,.stufe::before,.key::before,.preis-card::before,.price-card::before,.tcard::before,.exp::before,.q3-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.45),rgba(244,208,63,.7));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .45s;pointer-events:none;z-index:4}
+.art:hover::before,.featured:hover::before,.wk-glass:hover::before,.stufe:hover::before,.key:hover::before,.preis-card:hover::before,.price-card:hover::before,.tcard:hover::before,.exp:hover::before,.q3-card:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
+.art:hover,.featured:hover,.wk-glass:hover,.stufe:hover,.key:hover,.exp:hover,.q3-card:hover,.kc:hover,.price-card:hover,.preis-card:hover,.tcard:hover{box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+@keyframes brandshimmer{0%{background-position:0 0}100%{background-position:220% 0}}
+
+.tipgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
+.tip{position:relative;overflow:hidden;background:var(--pure);border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:0 12px 30px rgba(22,34,59,.06);transition:transform .35s,box-shadow .35s,border-color .35s}
+.tip:hover{transform:translateY(-5px);border-color:rgba(218,165,32,.5);box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+.tip::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(244,208,63,.16) 0%,transparent 45%,rgba(218,165,32,.12) 100%);opacity:0;transition:opacity .55s;pointer-events:none;z-index:1}
+.tip:hover::before{opacity:1}
+.tip::after{content:"";position:absolute;top:0;left:-75%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none;z-index:2}
+.tip:hover::after{opacity:1;animation:glasssweep 1.15s cubic-bezier(.4,0,.2,1) forwards}
+.tip>*{position:relative;z-index:3}
+.tip .tn{font-family:var(--serif);font-size:2rem;color:var(--gold-d);font-weight:800;line-height:1}
+.tip h3{font-family:var(--serif);color:var(--navy-2);font-size:1.14rem;margin:8px 0 8px;line-height:1.25}
+.tip p{font-size:.95rem;color:var(--ink);line-height:1.55}
+@media(max-width:760px){.tipgrid{grid-template-columns:1fr}}
+
+.voice-collage{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:900px;margin:0 auto;align-items:start}
+.voice-collage img{width:100%;border-radius:16px;box-shadow:0 16px 40px rgba(22,34,59,.16);border:4px solid #fff;display:block;aspect-ratio:3/4;object-fit:cover;transition:transform .4s,box-shadow .4s}
+.voice-collage img:hover{transform:translateY(-7px);box-shadow:0 26px 56px rgba(218,165,32,.28)}
+.voice-collage img:nth-child(2){margin-top:36px}
+.voice-collage img:nth-child(3){margin-top:16px}
+@media(max-width:680px){.voice-collage{grid-template-columns:1fr 1fr}.voice-collage img:nth-child(2){margin-top:0}.voice-collage img:nth-child(3){display:none}}
+
+/* Aufklapp-Kacheln (Fragen) + persönliche Geschichte */
+.qa-list{max-width:840px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.qa{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy-2));border:1px solid rgba(218,165,32,.34);border-radius:18px;overflow:hidden;box-shadow:0 16px 40px rgba(10,22,40,.22);transition:box-shadow .45s,transform .45s,border-color .45s}
+.qa:hover,.qa.open{transform:translateY(-4px);border-color:rgba(244,208,63,.7);box-shadow:0 0 44px rgba(218,165,32,.3),0 0 90px rgba(218,165,32,.14),0 18px 44px rgba(10,22,40,.3)}
+/* Gold-Schein leicht OBEN in der Kachel — pulsiert sanft von selbst (auch am Handy) */
+.qa::before{content:"";position:absolute;left:0;right:0;top:0;height:60%;background:linear-gradient(180deg,rgba(244,208,63,.15),rgba(218,165,32,.05) 45%,transparent 100%);opacity:.3;transition:opacity .55s;pointer-events:none;z-index:1;animation:qaglow 6.5s ease-in-out infinite}
+.qa:hover::before,.qa.open::before{opacity:1}
+/* goldener Glas-Schimmer, zieht durch */
+.qa::after{content:"";position:absolute;top:0;left:-75%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none;z-index:2}
+.qa:hover::after{opacity:1;animation:glasssweep 1.15s cubic-bezier(.4,0,.2,1) forwards}
+@keyframes glasssweep{0%{left:-75%}100%{left:135%}}
+@keyframes qaglow{0%,100%{opacity:.2}50%{opacity:.42}}
+.qa.open::before{animation:none}
+.qa:nth-child(2)::before{animation-delay:.45s}.qa:nth-child(3)::before{animation-delay:.9s}.qa:nth-child(4)::before{animation-delay:1.35s}.qa:nth-child(5)::before{animation-delay:1.8s}.qa:nth-child(6)::before{animation-delay:2.25s}.qa:nth-child(7)::before{animation-delay:2.7s}.qa:nth-child(8)::before{animation-delay:3.15s}.qa:nth-child(9)::before{animation-delay:3.6s}.qa:nth-child(10)::before{animation-delay:4.05s}
+.qa-head,.qa-body{position:relative;z-index:3}
+.qa-head{width:100%;text-align:left;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px;font-family:inherit}
+.qa-q{display:block;font-family:var(--serif);font-size:1.18rem;color:#fff;font-weight:700;line-height:1.25}
+.qa-teaser{display:block;font-size:.96rem;color:rgba(255,255,255,.66);line-height:1.5;margin-top:5px}
+.qa.open .qa-teaser{display:none}
+.qa-arrow{flex-shrink:0;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold-b);color:var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1rem;transition:transform .4s;animation:qapulse 1.9s ease-in-out infinite}
+.qa.open .qa-arrow{transform:rotate(180deg);animation:none}
+@keyframes qapulse{0%,100%{box-shadow:0 0 0 0 rgba(244,208,63,.5)}50%{box-shadow:0 0 0 9px rgba(244,208,63,0)}}
+.qa-body{max-height:0;overflow:hidden;background:#FCFBF8;transition:max-height .65s cubic-bezier(.22,1,.36,1)}
+.qa.open .qa-body{max-height:2600px;border-top:1px solid rgba(218,165,32,.3)}
+.qa-in{padding:26px 30px 30px}
+.qa-in p{font-size:1.04rem;color:var(--ink);line-height:1.78;margin:0 0 1.05rem}
+.qa-in p:first-child{font-size:1.16rem;line-height:1.62;color:var(--navy-2)}
+.qa-in p:last-child{margin-bottom:0}
+.qa-in p b,.qa-in p strong{color:var(--navy-2)}
+.pstory{position:relative;max-width:780px;margin:0 auto;background:linear-gradient(160deg,#fff,#FBFAF6);border:1px solid var(--line);border-radius:22px;padding:38px 44px;box-shadow:0 22px 60px rgba(22,34,59,.10),0 0 50px rgba(218,165,32,.06);overflow:hidden}
+.pstory::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.4),rgba(244,208,63,.7));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.5;pointer-events:none}
+.pstory::after{content:"\201C";position:absolute;top:6px;right:30px;font-family:var(--serif);font-size:7rem;line-height:1;color:rgba(218,165,32,.16);pointer-events:none}
+.pstory .pl{position:relative;font-family:var(--mont);font-size:.66rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.pstory p{position:relative;font-family:var(--serif);font-size:1.16rem;color:var(--navy-2);line-height:1.66;font-style:italic;margin:14px 0 0}
+.pstory .ps-close{margin-top:18px;padding-top:18px;border-top:1px solid var(--line);font-size:1.2rem;font-style:normal;color:var(--navy-2)}
+.pstory .ps-q{margin-top:14px;font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--ink);line-height:1.5}
+.pstory .ps-q b{display:block;margin-top:6px;font-style:normal;font-size:1.7rem;color:var(--gold-d);line-height:1.2}

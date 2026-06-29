@@ -17,9 +17,17 @@ h2{font-family:'Playfair Display',serif;color:var(--navy);font-size:1.3rem;margi
 p{margin:0 0 10px}
 .ph{background:rgba(218,165,32,.10);border:1px dashed var(--gold-d);border-radius:8px;padding:2px 8px;color:var(--gold-d);font-weight:600}
 .note{margin-top:40px;font-size:.85rem;color:#8A93A6;border-top:1px solid var(--line);padding-top:18px}
+
+/* === MARKEN-SIGNATUR: Schimmer + Gold/Blau-Glow auf allen Kacheln (Verbindung zur Community-Seite) === */
+.art,.featured,.wk-glass,.stufe,.key,.preis-card,.price-card,.tcard,.exp,.q3-card{position:relative}
+.art::before,.featured::before,.wk-glass::before,.stufe::before,.key::before,.preis-card::before,.price-card::before,.tcard::before,.exp::before,.q3-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.45),rgba(244,208,63,.7));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .45s;pointer-events:none;z-index:4}
+.art:hover::before,.featured:hover::before,.wk-glass:hover::before,.stufe:hover::before,.key:hover::before,.preis-card:hover::before,.price-card:hover::before,.tcard:hover::before,.exp:hover::before,.q3-card:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
+.art:hover,.featured:hover,.wk-glass:hover,.stufe:hover,.key:hover,.exp:hover,.q3-card:hover,.kc:hover,.price-card:hover,.preis-card:hover,.tcard:hover{box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+@keyframes brandshimmer{0%{background-position:0 0}100%{background-position:220% 0}}
 </style>
-</head>
+<link rel="stylesheet" href="dna.css"></head>
 <body>
+<div class="dna-left" aria-hidden="true"></div>
 <div class="wrap">
   <a class="back" href="index.html">← Zurück zur Startseite</a>
   <h1>Datenschutzerklärung</h1>

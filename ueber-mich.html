@@ -2,11 +2,23 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Über mich — Keine KI-Nerd. Eine Menschenkennerin. | Claudia Conen</title>
 <meta name="description" content="Claudia Conen — „Die Umsatzstimme". Wie aus einem schweigenden Kind die Stimme wurde, die Menschen bewegt. Voice-to-Brain®, ca. 35 Jahre Erfahrung, 4 Bücher.">
 <meta name="keywords" content="Claudia Conen, Die Umsatzstimme, Über mich, Voice-to-Brain, Keynote Speakerin, Sprechwirkung, Menschenkennerin">
 <link rel="canonical" href="https://claudiaconen.com/ueber-mich.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Claudia Conen">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Über mich — Keine KI-Nerd. Eine Menschenkennerin. | Claudia Conen">
+<meta property="og:description" content="Claudia Conen — „Die Umsatzstimme". Wie aus einem schweigenden Kind die Stimme wurde, die Menschen bewegt. Voice-to-Brain®, ca. 35 Jahre Erfahrung, 4 Bücher.">
+<meta property="og:url" content="https://claudiaconen.com/ueber-mich.html">
+<meta property="og:image" content="https://claudiaconen.com/assets/fotos/portrait-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Über mich — Keine KI-Nerd. Eine Menschenkennerin. | Claudia Conen">
+<meta name="twitter:description" content="Claudia Conen — „Die Umsatzstimme". Wie aus einem schweigenden Kind die Stimme wurde, die Menschen bewegt. Voice-to-Brain®, ca. 35 Jahre Erfahrung, 4 Bücher.">
+<meta name="twitter:image" content="https://claudiaconen.com/assets/fotos/portrait-hero.jpg">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="thema.css">
@@ -44,9 +56,17 @@
 .book .cover img{width:100%;height:100%;object-fit:cover}
 .book .bt{font-family:var(--serif);color:var(--navy-2);font-size:.9rem;margin-top:8px;font-weight:600}
 @media(max-width:760px){.uhero{grid-template-columns:1fr;text-align:center}.uhero .portrait{max-width:340px;margin:0 auto}.ustats{grid-template-columns:1fr 1fr;gap:26px 18px}.ustats .stat+.stat{border-left:none}.exp-grid{grid-template-columns:1fr 1fr}}
+
+/* === MARKEN-SIGNATUR: Schimmer + Gold/Blau-Glow auf allen Kacheln (Verbindung zur Community-Seite) === */
+.art,.featured,.wk-glass,.stufe,.key,.preis-card,.price-card,.tcard,.exp,.q3-card{position:relative}
+.art::before,.featured::before,.wk-glass::before,.stufe::before,.key::before,.preis-card::before,.price-card::before,.tcard::before,.exp::before,.q3-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(244,208,63,.7),rgba(218,165,32,.45),rgba(244,208,63,.7));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.45;transition:opacity .45s;pointer-events:none;z-index:4}
+.art:hover::before,.featured:hover::before,.wk-glass:hover::before,.stufe:hover::before,.key:hover::before,.preis-card:hover::before,.price-card:hover::before,.tcard:hover::before,.exp:hover::before,.q3-card:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
+.art:hover,.featured:hover,.wk-glass:hover,.stufe:hover,.key:hover,.exp:hover,.q3-card:hover,.kc:hover,.price-card:hover,.preis-card:hover,.tcard:hover{box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
+@keyframes brandshimmer{0%{background-position:0 0}100%{background-position:220% 0}}
 </style>
-</head>
+<link rel="stylesheet" href="dna.css"></head>
 <body>
+<div class="dna-left" aria-hidden="true"></div>
 <div class="top"><div class="top-in">
   <a href="index.html" class="brand">Claudia <b>Conen</b></a>
   <a href="index.html" class="back">← Zur Startseite</a>
@@ -107,7 +127,7 @@
 <section class="sec">
   <div class="sh"><span class="ey">Bücher</span><h2 style="font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--navy-2);font-weight:700">Geschrieben, um Menschen zu stärken</h2></div>
   <div class="books">
-    <div class="book"><div class="cover"><img src="assets/logos/buch-brainself.jpg" alt="Buch Brainself"></div><div class="bt">Brainself — Es geht um Dich selbst</div></div>
+    <div class="book"><div class="cover"><img src="assets/logos/buch-brainself.jpg" alt="Buch Brainself" loading="lazy"></div><div class="bt">Brainself — Es geht um Dich selbst</div></div>
     <div class="book"><div class="cover">📖 [Cover folgt]</div><div class="bt">Weiteres Buch</div></div>
     <div class="book"><div class="cover">📖 [Cover folgt]</div><div class="bt">Weiteres Buch</div></div>
     <div class="book"><div class="cover">📖 [Cover folgt]</div><div class="bt">Weiteres Buch</div></div>

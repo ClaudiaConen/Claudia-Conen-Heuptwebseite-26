@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Die ersten 180 Millisekunden: Warum Menschen dir (nicht) vertrauen | Claudia Conen</title>
 <meta name="description" content="In 180 Millisekunden entscheidet dein Gegenüber, ob es dir vertraut. Was in diesem Moment im Gehirn passiert — und die 5 Hebel, mit denen du ihn für dich gewinnst.">
@@ -37,6 +38,13 @@ b,strong{color:var(--navy-2)}
 .cta p{color:rgba(255,255,255,.82);margin-bottom:18px}
 .btn{font-family:var(--mont);font-weight:700;font-size:.86rem;text-decoration:none;border-radius:999px;padding:14px 30px;background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2);display:inline-block}
 .more-link{display:inline-block;margin:8px 0 60px;font-family:var(--mont);font-weight:700;font-size:.82rem;color:var(--gold-d);text-decoration:none}
+
+.art-hero{width:100%;border-radius:18px;margin:8px 0 4px;box-shadow:0 20px 50px rgba(22,34,59,.16);border:1px solid var(--line);aspect-ratio:16/9;object-fit:cover;display:block}
+.top{position:sticky;top:0;background:rgba(253,251,247,.92);backdrop-filter:blur(10px);z-index:50}
+.box{position:relative}
+.box::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.6px;background:linear-gradient(120deg,rgba(218,165,32,.5),rgba(96,181,255,.45),rgba(218,165,32,.5));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;pointer-events:none}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
 </style>
 </head>
 <body>
@@ -51,23 +59,22 @@ b,strong{color:var(--navy-2)}
     <h1>Die ersten 180 Millisekunden: Warum Menschen dir (nicht) vertrauen</h1>
     <div class="meta">Lesezeit ca. 5 Min · Wirkung &amp; Stimme</div>
   </div>
-
-  <p class="lead">Bevor du deinen ersten vollständigen Satz beendet hast, hat dein Gegenüber längst entschieden: vertrauenswürdig — oder nicht. Diese Entscheidung fällt in einem Wimpernschlag, lange bevor der Verstand mitredet. Die spannende Frage ist also nicht, <em>ob</em> du beurteilt wirst, sondern <b>wie du diesen Moment für dich gewinnst</b>.</p>
+  <img class="art-hero" src="../assets/fotos/foto-01.jpg" alt="Die ersten 180 Millisekunden: Warum Menschen dir (nicht) vertrauen">Bevor du deinen ersten vollständigen Satz beendet hast, hat dein Gegenüber längst entschieden: vertrauenswürdig — oder nicht. Diese Entscheidung fällt in einem Wimpernschlag, lange bevor der Verstand mitredet. Die spannende Frage ist also nicht, <em>ob</em> du beurteilt wirst, sondern <b>wie du diesen Moment für dich gewinnst</b>.</p>
 
   <p>Unser Gehirn ist auf Tempo gebaut. Über Jahrtausende war die wichtigste Frage nicht „Ist diese Person kompetent?", sondern „Ist sie eine Gefahr — oder kann ich ihr trauen?". Diese Uralt-Software läuft heute noch. Und sie urteilt blitzschnell.</p>
 
-  <h2>Was in diesem Moment passiert</h2>
+  <h2 class="reveal">Was in diesem Moment passiert</h2>
   <p>Noch bevor das bewusste Denken einsetzt, hat ein älterer Teil deines Gehirns die Lage bewertet: Stimme, Gesicht, Haltung, Energie. Das Ergebnis ist ein Gefühl — Sympathie oder Skepsis, Nähe oder Distanz. Erst danach sucht der Verstand nach Argumenten, die dieses Gefühl <b>bestätigen</b>. Das heißt: Menschen entscheiden emotional und begründen es anschließend rational.</p>
 
-  <p class="pull">Menschen prüfen nicht nur, <em>was</em> du sagst.<br>Sie spüren, <em>wie</em> du es meinst.</p>
+  <p class="pull reveal">Menschen prüfen nicht nur, <em>was</em> du sagst.<br>Sie spüren, <em>wie</em> du es meinst.</p>
 
-  <h2>Wärme schlägt Kompetenz — am Anfang</h2>
+  <h2 class="reveal">Wärme schlägt Kompetenz — am Anfang</h2>
   <p>Die Forschung zeigt: Im ersten Eindruck bewerten wir zwei Dinge — <b>Wärme</b> (Kann ich dieser Person trauen?) und <b>Kompetenz</b> (Kann sie etwas?). Und überraschend: Wärme kommt zuerst. Wer zu früh nur auf Kompetenz setzt, wirkt schnell kühl — und Kühle erzeugt Distanz. Vertrauen entsteht über Wärme; Kompetenz <em>verstärkt</em> es dann. Genau deshalb reicht Fachwissen allein nie.</p>
 
-  <h2>Die 5 Hebel, mit denen du den Moment gewinnst</h2>
+  <h2 class="reveal">Die 5 Hebel, mit denen du den Moment gewinnst</h2>
   <p>Die gute Nachricht: Dieser erste Eindruck ist kein Zufall. Er besteht aus Signalen, die du bewusst steuern kannst.</p>
 
-  <div class="box">
+  <div class="box reveal">
     <h3>Deine 5 Vertrauens-Hebel</h3>
     <ul>
       <li><b>Stimme:</b> ruhig, tief, mit Pausen. Hektik klingt nach Unsicherheit — Ruhe nach Souveränität.</li>
@@ -78,7 +85,7 @@ b,strong{color:var(--navy-2)}
     </ul>
   </div>
 
-  <h2>Voice-to-Brain: der direkte Weg</h2>
+  <h2 class="reveal">Voice-to-Brain: der direkte Weg</h2>
   <p>Genau hier setzt meine Arbeit an. Deine Stimme ist deine akustische Visitenkarte — sie trägt deine Botschaft <b>blitzschnell vom Ohr ins Herz</b>, bevor der Kopf überhaupt analysiert. Wer diesen Weg bewusst gestaltet, gewinnt Vertrauen nicht durch lautere Argumente, sondern durch spürbare Persönlichkeit.</p>
 
   <p>Die ersten 180 Millisekunden kannst du nicht abschalten. Aber du kannst sie <b>gestalten</b>. Und das verändert alles, was danach kommt.</p>
@@ -90,5 +97,9 @@ b,strong{color:var(--navy-2)}
   </div>
   <a class="more-link" href="../wissen.html">← Mehr Beiträge in der Wissensbibliothek</a>
 </article>
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});})();
+</script>
 </body>
 </html>
