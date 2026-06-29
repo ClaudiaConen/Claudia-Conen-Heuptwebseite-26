@@ -949,7 +949,9 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <span class="eyebrow" style="color:var(--gold-b)">Gratis für dich</span>
     <h2>Welcher Wirkungstyp bist du?</h2>
     <p>Erkenne in wenigen Minuten, wie du wirkst — und wie du sofort unverwechselbarer wirst. Plus: Impulse für hörbare Persönlichkeit direkt in dein Postfach.</p>
-    <form class="lead-form" action="https://formspree.io/f/DEIN-FORMSPREE-ID" method="POST">
+    <form class="lead-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return nlSubmit(event,this)">
+      <input type="hidden" name="form-name" value="newsletter">
+      <p hidden><label>Nicht ausfüllen: <input name="bot-field"></label></p>
       <input type="email" name="email" placeholder="Deine E-Mail" required>
       <button type="submit" class="btn btn-gold">Gratis sichern →</button>
     </form>
@@ -974,7 +976,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <span class="eyebrow">Dein nächster Schritt</span>
     <h2>Starke Kommunikation beginnt jetzt.</h2>
     <p>Das Erstgespräch: 30 Minuten. Kostenlos. Unverbindlich. <b>Und du gehst mit mindestens einer konkreten Erkenntnis raus — versprochen.</b></p>
-    <a href="#" onclick="openCM();return false;" class="btn btn-gold">Erstgespräch sichern</a> <a href="https://calendly.com/DEIN-CALENDLY-LINK" class="btn btn-ghost" rel="nofollow" target="_blank">📅 Termin direkt buchen</a>
+    <a href="#" onclick="openCM();return false;" class="btn btn-gold">Erstgespräch sichern</a> <a href="#" onclick="openCM();return false;" class="btn btn-ghost">📅 Termin anfragen</a>
   </div>
 </section>
 
@@ -1010,26 +1012,34 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <span class="eyebrow">Lass uns sprechen</span>
     <h3>Von Mensch zu Mensch.</h3>
     <p>Erzähl mir kurz, worum es geht — ich melde mich persönlich bei dir.</p>
-    <form class="cform" onsubmit="return cmSend(event)">
+    <form class="cform" name="kontakt" method="POST" data-netlify="true" netlify-honeypot="bot-field" onsubmit="return cmSend(event)">
+      <input type="hidden" name="form-name" value="kontakt">
+      <p hidden><label>Nicht ausfüllen: <input name="bot-field"></label></p>
       <input type="text" name="name" placeholder="Dein Name" required>
       <input type="email" name="email" placeholder="Deine E-Mail" required>
       <textarea name="message" placeholder="Worum geht's?" rows="3"></textarea>
       <button type="submit" class="btn btn-gold">Anfrage senden</button>
     </form>
     <div class="cmok" hidden>Danke! Ich melde mich persönlich bei dir. 🙏</div>
+    <!-- WhatsApp/Telefon: echte Nummer von Claudia eintragen, dann einkommentieren
     <div class="cwa"><span class="cwa-lbl">Lieber direkt? Ganz unkompliziert:</span>
       <div class="cwa-row">
-        <a href="https://wa.me/49" class="cwa-btn wa" rel="nofollow">💬 WhatsApp</a>
-        <a href="tel:+49" class="cwa-btn tel">📞 Anrufen</a>
+        <a href="https://wa.me/49XXXXXXXXXX" class="cwa-btn wa" rel="nofollow">💬 WhatsApp</a>
+        <a href="tel:+49XXXXXXXXXX" class="cwa-btn tel">📞 Anrufen</a>
       </div>
     </div>
+    -->
   </div>
 </div>
 <script>
 function openCM(){var m=document.getElementById('cmodal');m.classList.add('on');m.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
 function closeCM(){var m=document.getElementById('cmodal');m.classList.remove('on');m.setAttribute('aria-hidden','true');document.body.style.overflow='';}
-var CONTACT_ENDPOINT='https://formspree.io/f/DEIN-FORMSPREE-ID';
-function cmSend(e){e.preventDefault();var f=e.target;if(CONTACT_ENDPOINT.indexOf('DEIN-')===-1){fetch(CONTACT_ENDPOINT,{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}});}f.style.display='none';document.querySelector('.cmok').hidden=false;return false;}
+function cmSend(e){e.preventDefault();var f=e.target;
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){});
+  f.style.display='none';document.querySelector('.cmok').hidden=false;return false;}
+function nlSubmit(e,f){e.preventDefault();
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){});
+  f.innerHTML='<p style="color:var(--gold-b);font-family:var(--serif);font-size:1.15rem;margin:6px 0">Danke! Schau gleich in dein Postfach. 💛</p>';return false;}
 document.addEventListener('keydown',function(e){if(e.key==='Escape')closeCM();});
 </script>
 <script>
