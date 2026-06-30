@@ -150,8 +150,8 @@ footer a{color:var(--gold-b);text-decoration:none;margin:0 8px}
 .tipgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
 .tip{position:relative;overflow:hidden;background:var(--pure);border:1px solid var(--line);border-radius:18px;padding:24px 22px;box-shadow:0 12px 30px rgba(22,34,59,.06);transition:transform .35s,box-shadow .35s,border-color .35s}
 .tip:hover{transform:translateY(-5px);border-color:rgba(218,165,32,.5);box-shadow:0 0 40px rgba(218,165,32,.28),0 0 80px rgba(218,165,32,.12),0 16px 40px rgba(22,34,59,.12)}
-.tip::before{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(135deg,rgba(244,208,63,.16) 0%,transparent 45%,rgba(218,165,32,.12) 100%);opacity:0;transition:opacity .55s;pointer-events:none;z-index:1}
-.tip:hover::before{opacity:1}
+.tip::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(120deg,rgba(244,208,63,.8),rgba(218,165,32,.4),rgba(244,208,63,.8));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .45s;pointer-events:none;z-index:1}
+.tip:hover::before{opacity:1;animation:brandshimmer 3s linear infinite}
 .tip::after{content:"";position:absolute;top:0;left:-75%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none;z-index:2}
 .tip:hover::after{opacity:1;animation:glasssweep 1.15s cubic-bezier(.4,0,.2,1) forwards}
 .tip>*{position:relative;z-index:3}
@@ -172,15 +172,12 @@ footer a{color:var(--gold-b);text-decoration:none;margin:0 8px}
 .qa{position:relative;background:linear-gradient(160deg,var(--navy),var(--navy-2));border:1px solid rgba(218,165,32,.34);border-radius:18px;overflow:hidden;box-shadow:0 16px 40px rgba(10,22,40,.22);transition:box-shadow .45s,transform .45s,border-color .45s}
 .qa:hover,.qa.open{transform:translateY(-4px);border-color:rgba(244,208,63,.7);box-shadow:0 0 44px rgba(218,165,32,.3),0 0 90px rgba(218,165,32,.14),0 18px 44px rgba(10,22,40,.3)}
 /* Gold-Schein leicht OBEN in der Kachel — pulsiert sanft von selbst (auch am Handy) */
-.qa::before{content:"";position:absolute;left:0;right:0;top:0;height:60%;background:linear-gradient(180deg,rgba(244,208,63,.15),rgba(218,165,32,.05) 45%,transparent 100%);opacity:.3;transition:opacity .55s;pointer-events:none;z-index:1;animation:qaglow 6.5s ease-in-out infinite}
-.qa:hover::before,.qa.open::before{opacity:1}
+.qa::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:linear-gradient(120deg,rgba(244,208,63,.85),rgba(218,165,32,.4),rgba(244,208,63,.85));background-size:220% 100%;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.42;transition:opacity .45s;pointer-events:none;z-index:1}
+.qa:hover::before,.qa.open::before{opacity:1;animation:brandshimmer 3s linear infinite}
 /* goldener Glas-Schimmer, zieht durch */
 .qa::after{content:"";position:absolute;top:0;left:-75%;width:55%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg);opacity:0;pointer-events:none;z-index:2}
 .qa:hover::after{opacity:1;animation:glasssweep 1.15s cubic-bezier(.4,0,.2,1) forwards}
 @keyframes glasssweep{0%{left:-75%}100%{left:135%}}
-@keyframes qaglow{0%,100%{opacity:.2}50%{opacity:.42}}
-.qa.open::before{animation:none}
-.qa:nth-child(2)::before{animation-delay:.45s}.qa:nth-child(3)::before{animation-delay:.9s}.qa:nth-child(4)::before{animation-delay:1.35s}.qa:nth-child(5)::before{animation-delay:1.8s}.qa:nth-child(6)::before{animation-delay:2.25s}.qa:nth-child(7)::before{animation-delay:2.7s}.qa:nth-child(8)::before{animation-delay:3.15s}.qa:nth-child(9)::before{animation-delay:3.6s}.qa:nth-child(10)::before{animation-delay:4.05s}
 .qa-head,.qa-body{position:relative;z-index:3}
 .qa-head{width:100%;text-align:left;background:none;border:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px;font-family:inherit}
 .qa-q{display:block;font-family:var(--serif);font-size:1.18rem;color:#fff;font-weight:700;line-height:1.25}
