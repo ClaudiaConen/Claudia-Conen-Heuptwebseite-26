@@ -112,6 +112,25 @@
   <p class="pull">Du kannst nicht ändern, was dir passiert ist.<br>Aber du besitzt die Macht, aus dem Schlimmsten das Beste zu machen.</p>
 </section>
 
+<style>
+.moments{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1000px;margin:0 auto}
+.mom{position:relative;overflow:hidden;aspect-ratio:16/10;border-radius:18px;background:linear-gradient(155deg,#16223B,#0A1628);border:1px solid rgba(218,165,32,.4);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;color:#fff;box-shadow:0 16px 40px rgba(10,22,40,.22);transition:transform .4s,box-shadow .4s}
+.mom:hover{transform:translateY(-5px);box-shadow:0 0 44px rgba(218,165,32,.28)}
+.mom-tag{position:absolute;top:12px;left:12px;font-family:var(--mont);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;color:var(--navy-2);background:linear-gradient(135deg,var(--gold),var(--gold-b));border-radius:999px;padding:4px 10px;font-weight:700}
+.mom-play{width:60px;height:60px;border-radius:50%;border:2px solid var(--gold-b);color:var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1.3rem;animation:mompulse 2.3s ease-in-out infinite}
+@keyframes mompulse{0%,100%{box-shadow:0 0 0 0 rgba(244,208,63,.45)}50%{box-shadow:0 0 0 12px rgba(244,208,63,0)}}
+.mom-cap{font-family:var(--serif);font-style:italic;color:rgba(255,255,255,.9);padding:0 18px;text-align:center;line-height:1.4}
+@media(max-width:760px){.moments{grid-template-columns:1fr}}
+</style>
+<section class="sec">
+  <div class="sh"><span class="ey">Sieh &amp; hör es selbst</span><h2 style="font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--navy-2);font-weight:700">Momente, die mehr sagen als Worte</h2></div>
+  <div class="moments">
+    <div class="mom"><span class="mom-tag">Video folgt</span><div class="mom-play">▶</div><div class="mom-cap">Meine Geschichte — in 90 Sekunden</div></div>
+    <div class="mom"><span class="mom-tag">Video folgt</span><div class="mom-play">▶</div><div class="mom-cap">Live auf der Bühne — ein Moment, der bleibt</div></div>
+    <div class="mom"><span class="mom-tag">Hörprobe folgt</span><div class="mom-play">▶</div><div class="mom-cap">Meine Stimme — hör selbst, was sie auslöst</div></div>
+  </div>
+</section>
+
 <section class="sec tint">
   <div class="sh"><span class="ey">Meine Expertise</span><h2 style="font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.4rem);color:var(--navy-2);font-weight:700">Sechs Felder, ein Ziel: deine Wirkung</h2></div>
   <div class="exp-grid">
