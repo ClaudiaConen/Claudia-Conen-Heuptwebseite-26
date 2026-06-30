@@ -154,6 +154,16 @@ nav.scrolled{background:rgba(253,251,247,.86);backdrop-filter:blur(14px);box-sha
 .wfaq details[open] summary::after{transform:rotate(45deg)}
 .wfaq details p{margin-top:10px;color:var(--ink);font-size:1rem;line-height:1.75}
 
+/* Untere FAQ „Bevor wir sprechen" — Navy-Premium (wie Stimme-Seite) */
+#faq .faq-item{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--navy),var(--navy-2));border:1px solid rgba(218,165,32,.34);border-radius:16px;margin:0 0 14px;box-shadow:0 14px 34px rgba(10,22,40,.2);transition:border-color .35s,box-shadow .35s}
+#faq .faq-item[open],#faq .faq-item:hover{border-color:rgba(244,208,63,.65);box-shadow:0 0 36px rgba(218,165,32,.22),0 16px 40px rgba(10,22,40,.28)}
+#faq .faq-q{font-family:var(--serif);font-size:1.14rem;color:#fff;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:20px 24px}
+#faq .faq-q::-webkit-details-marker{display:none}
+#faq .faq-q::after{content:'+';flex-shrink:0;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold-b);color:var(--gold-b);display:flex;align-items:center;justify-content:center;font-size:1.4rem;line-height:1;transition:transform .35s,background .3s}
+#faq .faq-item[open] .faq-q::after{transform:rotate(45deg);background:rgba(244,208,63,.14)}
+#faq .faq-a{background:#FCFBF8;border-top:1px solid rgba(218,165,32,.3);color:var(--ink);font-size:1.02rem;line-height:1.72;padding:18px 24px 22px}
+#faq .faq-a b{color:var(--navy-2)}
+
 .wk-audio{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:6px;font-family:var(--mont);font-weight:700;font-size:.74rem;letter-spacing:.04em;color:var(--gold-d);background:rgba(218,165,32,.1);border:1px solid rgba(218,165,32,.45);border-radius:999px;padding:7px 14px;cursor:pointer;transition:.2s}
 .wk-audio:hover{background:rgba(218,165,32,.2)}
 .wk-audio.playing{background:linear-gradient(135deg,var(--gold),var(--gold-b));color:var(--navy-2)}
