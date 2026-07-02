@@ -351,6 +351,11 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 .price-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px 22px;display:flex;flex-direction:column;box-shadow:0 14px 38px rgba(22,34,59,.07);transition:transform .25s,box-shadow .25s}
 .price-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(22,34,59,.13)}
 .price-card.featured{background:linear-gradient(170deg,#fff,var(--champ));border-color:var(--gold)}
+.pc-badge{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--mont);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--navy-2);background:linear-gradient(135deg,var(--gold),var(--gold-b));padding:5px 14px;border-radius:999px;box-shadow:0 6px 16px rgba(218,165,32,.35);z-index:6}
+.trust-ladder{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 10px;max-width:940px;margin:0 auto 36px;font-family:var(--mont);font-size:.78rem;font-weight:700;color:var(--navy-2)}
+.trust-ladder span{background:rgba(218,165,32,.1);border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.trust-ladder span b{color:var(--gold-d)}
+.trust-ladder i{color:var(--gold-d);font-style:normal}
 .pc-tag{font-family:var(--mont);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
 .price-card h3{font-family:var(--serif);font-size:1.3rem;color:var(--navy-2);margin:8px 0 6px}
 .pc-price{font-family:var(--serif);font-size:1.7rem;color:var(--navy-2);font-weight:700;margin-bottom:14px}
@@ -934,11 +939,12 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
 <section class="sec-pad" id="angebote">
   <div class="wrap">
     <div class="sh reveal"><span class="eyebrow">Dein Weg mit mir</span><h2>Vom ersten Funken bis zur großen Bühne</h2><p>Für jede Etappe der richtige Schritt — du entscheidest, wie weit du gehst.</p></div>
+    <div class="trust-ladder reveal"><span><b>1</b> Gratis-Test</span><i>→</i><span><b>2</b> Erstgespräch</span><i>→</i><span><b>3</b> Coaching</span><i>→</i><span><b>4</b> Bühne &amp; Ausbildung</span><i>→</i><span><b>5</b> Community</span></div>
     <div class="price-grid reveal">
       <div class="price-card"><span class="pc-tag">Zum Kennenlernen</span><h3>Wirkungstyp-Test</h3><div class="pc-price">Gratis</div><ul><li>In 3 Minuten deinen Wirkungstyp erkennen</li><li>Sofort-Impuls für mehr Wirkung</li><li>Unverbindlich</li></ul><a href="#lead" class="btn btn-ghost">Test starten</a></div>
       <div class="price-card"><span class="pc-tag">Training</span><h3>Masterclass &amp; Coaching</h3><div class="pc-price">ab 490 €<small>individuell</small></div><ul><li>1:1 oder Gruppe</li><li>Stimme · Rhetorik · Auftreten</li><li>Praxisnah &amp; persönlich</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Anfragen</a></div>
-      <div class="price-card featured"><span class="pc-tag">Beliebt</span><h3>Keynote</h3><div class="pc-price">ab 3.700 €<small>individuell</small></div><ul><li>Mensch &amp; KI · Wirkung · Persönlichkeit</li><li>Maßgeschneidert auf dein Event</li><li>Live oder hybrid</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-gold">Keynote anfragen</a></div>
-      <div class="price-card"><span class="pc-tag">Ausbildung</span><h3>Redner-Ausbildung</h3><div class="pc-price">ab 4.990 €<small>individuell</small></div><ul><li>Speaker- oder Freie-Redner-Weg</li><li>Eigenes Zertifikat</li><li>Von der Idee bis zur Bühne</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Mehr erfahren</a></div>
+      <div class="price-card featured"><span class="pc-badge">★ Beliebteste Wahl</span><span class="pc-tag">Beliebt</span><h3>Keynote</h3><div class="pc-price">ab 3.700 €<small>individuell</small></div><ul><li>Mensch &amp; KI · Wirkung · Persönlichkeit</li><li>Maßgeschneidert auf dein Event</li><li>Live oder hybrid</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-gold">Keynote anfragen</a></div>
+      <div class="price-card"><span class="pc-badge">Nur wenige Plätze</span><span class="pc-tag">Ausbildung</span><h3>Redner-Ausbildung</h3><div class="pc-price">ab 4.990 €<small>individuell</small></div><ul><li>Speaker- oder Freie-Redner-Weg</li><li>Eigenes Zertifikat</li><li>Von der Idee bis zur Bühne</li></ul><a href="#" onclick="openCM();return false;" class="btn btn-ghost">Mehr erfahren</a></div>
     </div>
     <p class="price-note">Alle Preise netto &amp; individuell auf dein Ziel zugeschnitten. <b>VIP-Begleitung &amp; Inhouse-Programme auf Anfrage.</b></p>
     <div style="text-align:center;margin-top:28px"><a class='btn btn-gold' href='/produkte'>Alle Angebote &amp; Preise ansehen →</a></div>
