@@ -73,7 +73,32 @@ nav.scrolled{background:rgba(253,251,247,.86);backdrop-filter:blur(14px);box-sha
 .nav-links{display:flex;gap:26px;align-items:center}
 .nav-links a{font-family:var(--mont);font-size:.8rem;font-weight:600;letter-spacing:.04em;color:var(--ink);text-decoration:none;text-transform:uppercase;transition:color .2s}
 .nav-links a:hover{color:var(--gold-d)}
-@media(max-width:900px){.nav-links a:not(.btn){display:none}}
+.nav-burger{display:none;background:none;border:none;font-size:1.6rem;line-height:1;color:var(--navy-2);cursor:pointer;padding:4px 8px}
+@media(max-width:900px){
+  .nav-burger{display:block}
+  .nav-in{position:relative}
+  .nav-links{position:absolute;top:calc(100% + 1px);left:0;right:0;background:var(--cream);flex-direction:column;align-items:stretch;gap:0;max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 24px 44px rgba(22,34,59,.14);border-bottom:1px solid var(--line)}
+  #nav.open .nav-links{max-height:560px}
+  .nav-links a:not(.btn){display:block;padding:14px 24px;border-top:1px solid var(--line)}
+  .nav-links .btn{margin:14px 24px;text-align:center}
+}
+/* Kontakt-Modal (vorher ungestylt -> Inhalt lag am Seitenende) */
+.cmodal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.cmodal.on{display:flex}
+.cmodal-bg{position:absolute;inset:0;background:rgba(10,22,40,.62);backdrop-filter:blur(4px)}
+.cmodal-box{position:relative;z-index:2;background:var(--pure);border:1px solid var(--line);border-radius:22px;max-width:460px;width:100%;padding:34px 30px 30px;box-shadow:0 30px 80px rgba(10,22,40,.45);max-height:90vh;overflow:auto}
+.cmodal-x{position:absolute;top:14px;right:16px;background:none;border:none;font-size:1.3rem;color:var(--muted);cursor:pointer;line-height:1}
+.cmodal-box h3{font-family:var(--serif);color:var(--navy-2);font-size:1.5rem;margin:6px 0 4px}
+.cmodal-box p{color:var(--ink);font-size:.98rem;margin-bottom:16px}
+.cform{display:flex;flex-direction:column;gap:12px}
+.cform input,.cform textarea{font-family:var(--sans);font-size:1rem;padding:13px 16px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+.cmok{color:var(--gold-d);font-family:var(--serif);font-size:1.1rem;padding:10px 0}
+.cwa{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.cwa-lbl{font-size:.85rem;color:var(--muted)}
+.cwa-row{display:flex;gap:10px;margin-top:8px}
+.cwa-btn{flex:1;text-align:center;padding:11px;border-radius:12px;text-decoration:none;font-family:var(--mont);font-weight:700;font-size:.85rem}
+.cwa-btn.wa{background:#25D366;color:#fff}.cwa-btn.tel{background:var(--navy-2);color:#fff}
+@media(max-width:600px){.trust-ladder{font-size:.72rem;gap:6px 8px}.trust-ladder span{padding:6px 12px}}
 
 /* HERO */
 .hero{padding:clamp(9rem,14vw,11rem) 0 clamp(3rem,6vw,5rem);overflow:hidden;
@@ -522,6 +547,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
     <a href='/wissen'>Wissen</a>
     <a href="#kontakt" class="btn btn-gold" style="padding:11px 22px">Erstgespräch</a>
   </div>
+  <button class="nav-burger" aria-label="Menü öffnen" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
 </div></nav>
 
 <!-- HERO -->
@@ -1011,6 +1037,7 @@ footer a{color:rgba(255,255,255,.78);text-decoration:none}footer .foot-legal a{c
   // Reveal on scroll
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
   document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  document.querySelectorAll('.nav-links a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
   // Hör mich
   var b=document.getElementById('listen'),hero=document.getElementById('hero');
   var a=new Audio('assets/claudia-voice-signature.mp3');
